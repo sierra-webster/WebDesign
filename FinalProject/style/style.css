@@ -1,4 +1,4 @@
-/* Local Fraunces Font Faces */
+/* --- FONT --- */
 @font-face {
   font-family: 'FrauncesLocal';
   src: url('fonts/Fraunces.ttf') format('truetype');
@@ -68,7 +68,7 @@ body {
   padding-top: 74px;
 }
 
-/* Fixed Full-Width Top Navigation Bar */
+/* --- FIXED NAV BAR --- */
 .navbar {
   position: fixed;
   top: 0;
@@ -113,7 +113,7 @@ body {
   gap: 2rem;
 }
 
-/* Underline + Glow + Subtle Movement on Hover */
+/* --- NAV BAR LINKS AND HOVER EFFECTS ---*/
 .nav-links a {
   position: relative;
   text-decoration: none;
@@ -221,7 +221,7 @@ body {
   box-shadow: 0 6px 16px rgba(199, 249, 210, 0.55);
 }
 
-/* Main Content Container */
+/* --- Main Content --- */
 .sandbox-wrapper {
   flex: 1;
   width: 100%;
@@ -262,7 +262,7 @@ body {
   margin-bottom: 1rem;
 }
 
-/* Fraunces Header Typography */
+/* --- Fraunces HEADER --- */
 .display-title {
   font-family: 'FrauncesLocal', Georgia, serif;
   font-variation-settings: "SOFT" 100, "WONK" 1;
@@ -357,7 +357,7 @@ body {
   color: #ffffff;
 }
 
-/* Full-Width Edge-to-Edge Translucent Mint Footer */
+/* --- FOOTER --- */
 .sandbox-footer {
   width: 100%;
   border-radius: 0;
@@ -431,5 +431,217 @@ body {
     gap: 1rem;
     font-size: 0.82rem;
     overflow-x: auto;
+  }
+}
+
+/* --- INDEX.HTML --- */
+.home-wrapper {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  padding-bottom: 3.5rem;
+}
+
+.home-header-card,
+.social-grid,
+.shop-cta-band,
+.newsletter-band {
+  width: 100%;
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.home-header-card {
+  margin-top: 2rem;
+  padding: 2.25rem;
+  border-radius: 24px;
+  background: var(--glass-white);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+}
+
+/* --- HERO BANNER --- */
+.hero-fade-banner {
+  width: 100%;
+  height: clamp(340px, 62vh, 580px);
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-fade-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.45) 14%,
+    black 28%,
+    black 72%,
+    rgba(0, 0, 0, 0.45) 86%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.45) 14%,
+    black 28%,
+    black 72%,
+    rgba(0, 0, 0, 0.45) 86%,
+    transparent 100%
+  );
+}
+
+/* 3-Column Social Grid (YouTube Shorts, TikTok, Instagram) */
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(199, 249, 210, 0.85);
+  border-radius: 24px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+}
+
+.social-card {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-height: 360px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(204, 55, 132, 0.12);
+}
+
+.social-card h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.embed-slot {
+  flex: 1;
+  border-radius: 14px;
+  background: rgba(230, 224, 235, 0.55);
+  border: 1px dashed rgba(42, 25, 34, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Shop CTA Band */
+.shop-cta-band {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.shop-cta-inner {
+  background: var(--glass-white);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 1.75rem 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+}
+
+.shop-cta-inner h2,
+.newsletter-inner h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.shop-cta-inner h2 em,
+.newsletter-inner h2 em {
+  font-style: italic;
+  color: var(--pink-bold);
+}
+
+/* Newsletter Band */
+.newsletter-band {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.newsletter-inner {
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(199, 249, 210, 0.85);
+  border-radius: 24px;
+  padding: 2rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+}
+
+.newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.newsletter-form input[type="email"] {
+  flex: 1 1 260px;
+  padding: 0.78rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(42, 25, 34, 0.18);
+  background: rgba(255, 255, 255, 0.88);
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.92rem;
+  color: var(--ink-dark);
+  outline: none;
+}
+
+.newsletter-form input[type="email"]:focus {
+  border-color: var(--pink-bold);
+  box-shadow: 0 0 0 3px rgba(204, 55, 132, 0.18);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .social-grid {
+    grid-template-columns: 1fr;
   }
 }
