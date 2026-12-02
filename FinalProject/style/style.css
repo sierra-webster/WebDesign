@@ -473,6 +473,8 @@ body {
 /* --- HERO BANNER --- */
 .hero-fade-banner {
   width: 100%;
+  max-width: 960px; /* Slightly smaller/tighter frame than full-screen width; use 100% if you want edge-to-edge */
+  margin: -1.5rem auto 0; /* Pulls the banner up closer to the top header */
   height: auto;
   overflow: visible;
   position: relative;
@@ -486,19 +488,19 @@ body {
   -webkit-mask-image: linear-gradient(
     to bottom,
     transparent 0%,
-    rgba(0, 0, 0, 0.75) 10%,
-    black 20%,
-    black 88%,
-    rgba(0, 0, 0, 0.75) 95%,
+    rgba(0, 0, 0, 0.72) 7%,
+    black 15%,
+    black 84%,
+    rgba(0, 0, 0, 0.72) 93%,
     transparent 100%
   );
   mask-image: linear-gradient(
     to bottom,
     transparent 0%,
-    rgba(0, 0, 0, 0.75) 10%,
-    black 20%,
-    black 88%,
-    rgba(0, 0, 0, 0.75) 95%,
+    rgba(0, 0, 0, 0.72) 7%,
+    black 15%,
+    black 84%,
+    rgba(0, 0, 0, 0.72) 93%,
     transparent 100%
   );
 }
