@@ -503,36 +503,36 @@ body {
   );
 }
 
-/* 3-Column Social Grid (YouTube Shorts, TikTok, Instagram) */
+/* 3-Column Green Social Cards (No Outer Box, No Inner White Boxes) */
 .social-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
-  background: var(--mint-translucent);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(199, 249, 210, 0.85);
-  border-radius: 24px;
-  padding-top: 2rem;
-  padding-bottom: 2rem;
-  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding-top: 0;
+  padding-bottom: 0;
 }
 
 .social-card {
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.92);
-  border-radius: 18px;
-  padding: 1.35rem;
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(46, 125, 91, 0.24);
+  border-radius: 22px;
+  padding: 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.9rem;
   min-height: 360px;
+  box-shadow: 0 12px 28px rgba(42, 25, 34, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .social-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 24px rgba(204, 55, 132, 0.12);
+  box-shadow: 0 14px 28px rgba(46, 125, 91, 0.16);
 }
 
 .social-card h2 {
@@ -545,13 +545,14 @@ body {
 
 .embed-slot {
   flex: 1;
-  border-radius: 14px;
-  background: rgba(230, 224, 235, 0.55);
-  border: 1px dashed rgba(42, 25, 34, 0.2);
+  background: transparent;
+  border: none;
+  border-radius: 0;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 1rem;
+  padding: 0.75rem 0;
   text-align: center;
 }
 
