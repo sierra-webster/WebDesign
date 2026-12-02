@@ -529,7 +529,9 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
-  min-height: 430px;
+  height: 460px;
+  max-height: 460px;
+  overflow: hidden;
   box-shadow: 0 12px 28px rgba(42, 25, 34, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -549,6 +551,8 @@ body {
 
 .embed-slot {
   flex: 1;
+  min-height: 0;
+  width: 100%;
   background: none;
   border: none;
   border-radius: 0;
@@ -556,8 +560,38 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 0.5rem 0;
+  padding: 0;
   text-align: center;
+  overflow: hidden;
+}
+
+.instagram-embed-slot .instagram-media,
+.instagram-embed-slot iframe {
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 330px !important;
+  max-height: 330px !important;
+  margin: 0 auto !important;
+  border-radius: 14px !important;
+}
+
+@media (max-width: 900px) {
+  .social-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .social-card {
+    height: auto;
+    max-height: none;
+    min-height: 380px;
+  }
+
+  .instagram-embed-slot .instagram-media,
+  .instagram-embed-slot iframe {
+    height: 360px !important;
+    max-height: 360px !important;
+  }
 }
 
 /* Shop CTA Band */
