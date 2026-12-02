@@ -473,35 +473,32 @@ body {
 /* --- HERO BANNER --- */
 .hero-fade-banner {
   width: 100%;
-  max-height: 78vh;
-  overflow: hidden;
+  height: auto;
+  overflow: visible;
   position: relative;
 }
 
 .hero-fade-banner img {
   width: 100%;
   height: auto;
-  max-height: 78vh;
-  object-fit: contain;
-  object-position: center bottom;
+  max-height: none;
   display: block;
-  margin: 0 auto;
   -webkit-mask-image: linear-gradient(
     to bottom,
     transparent 0%,
-    rgba(0, 0, 0, 0.75) 12%,
-    black 22%,
+    rgba(0, 0, 0, 0.75) 10%,
+    black 20%,
     black 88%,
-    rgba(0, 0, 0, 0.7) 96%,
+    rgba(0, 0, 0, 0.75) 95%,
     transparent 100%
   );
   mask-image: linear-gradient(
     to bottom,
     transparent 0%,
-    rgba(0, 0, 0, 0.75) 12%,
-    black 22%,
+    rgba(0, 0, 0, 0.75) 10%,
+    black 20%,
     black 88%,
-    rgba(0, 0, 0, 0.7) 96%,
+    rgba(0, 0, 0, 0.75) 95%,
     transparent 100%
   );
 }
