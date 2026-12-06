@@ -664,7 +664,7 @@ body {
   white-space: nowrap;
 }
 
-/* Desktop YouTube Short Embed Sizing */
+/* Desktop YouTube Short & TikTok Embed Sizing */
 .shorts-embed-slot iframe {
   width: 230px;
   max-width: 100%;
@@ -674,6 +674,17 @@ body {
   border-radius: 14px;
   margin: 0 auto;
   display: block;
+}
+
+.tiktok-embed-slot .tiktok-embed,
+.tiktok-embed-slot iframe {
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 405px !important;
+  max-height: 405px !important;
+  margin: 0 auto !important;
+  border-radius: 14px !important;
 }
 
 /* --- Social Media Embeds on INDEX.HTML --- */
@@ -689,9 +700,10 @@ body {
   }
 
   .instagram-embed-slot .instagram-media,
-  .instagram-embed-slot iframe {
+  .instagram-embed-slot iframe,
+  .tiktok-embed-slot .tiktok-embed,
+  .tiktok-embed-slot iframe {
     height: 420px !important;
     max-height: 420px !important;
   }
 }
-
