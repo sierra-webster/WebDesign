@@ -740,14 +740,14 @@ body {
 
 /* ---- Personal Story Card ---- */
 .about-story-card {
-  background: var(--mint-translucent);
+  background: var(--glass-white);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(46, 125, 91, 0.25);
+  border: 1px solid var(--glass-border);
   border-radius: 24px;
   padding: 2.5rem;
   display: grid;
-  grid-template-columns: 1.35fr 0.85fr;
+  grid-template-columns: 1.3fr 0.9fr;
   align-items: center;
   gap: 2.5rem;
   box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
