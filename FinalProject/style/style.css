@@ -664,6 +664,7 @@ body {
   white-space: nowrap;
 }
 
+/* --- Social Media Embeds on INDEX.HTML --- */
 @media (max-width: 900px) {
   .social-grid {
     grid-template-columns: 1fr;
@@ -680,4 +681,16 @@ body {
     height: 420px !important;
     max-height: 420px !important;
   }
+
+  .shorts-embed-slot iframe {
+  width: 100%;
+  max-width: 245px;
+  height: 100%;
+  max-height: 405px;
+  border: none;
+  border-radius: 14px;
+  margin: 0 auto;
+  display: block;
+ }
 }
+
