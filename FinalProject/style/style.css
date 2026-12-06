@@ -948,3 +948,192 @@ body {
     transform: rotate(2deg);
   }
 }
+/* ------------------ SHOP.HTML ------------------- */
+.shop-wrapper {
+  flex: 1;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.25rem 5% 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.shop-hero {
+  background: var(--glass-white);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 2rem 2.25rem;
+  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+}
+
+.shop-display-title {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: clamp(2.2rem, 4vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--ink-dark);
+  margin-bottom: 0.65rem;
+}
+
+.shop-display-title em,
+.shop-more-inner h2 em,
+.storefront-card h2 em {
+  font-style: italic;
+  color: var(--pink-bold);
+}
+
+.shop-hero p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+/* ---- PRODUCT GRID ---- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.product-card {
+  background: var(--glass-white);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  box-shadow: 0 12px 28px rgba(42, 25, 34, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(204, 55, 132, 0.12);
+}
+
+.product-img-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.product-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.product-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin-bottom: 0.35rem;
+}
+
+.product-card .btn {
+  margin-top: auto;
+  width: 100%;
+}
+
+/* ---- SHOP MORE BAND ---- */
+.shop-more-inner {
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(46, 125, 91, 0.25);
+  border-radius: 24px;
+  padding: 2rem 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
+}
+
+.shop-more-inner h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-weight: 600;
+  color: var(--ink-dark);
+  margin-bottom: 0.35rem;
+}
+
+.shop-more-inner p {
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+}
+
+/* ---- STOREFRONT GRID ---- */
+.storefront-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.storefront-card {
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(46, 125, 91, 0.25);
+  border-radius: 22px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  box-shadow: 0 12px 28px rgba(42, 25, 34, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.storefront-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(46, 125, 91, 0.16);
+}
+
+.storefront-card h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.storefront-card p {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin-bottom: 0.35rem;
+}
+
+.storefront-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+@media (max-width: 900px) {
+  .product-grid,
+  .storefront-grid {
+    grid-template-columns: 1fr;
+  }
+}
