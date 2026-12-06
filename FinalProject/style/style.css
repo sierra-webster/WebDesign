@@ -664,6 +664,18 @@ body {
   white-space: nowrap;
 }
 
+/* Desktop YouTube Short Embed Sizing */
+.shorts-embed-slot iframe {
+  width: 230px;
+  max-width: 100%;
+  height: 405px;
+  max-height: 405px;
+  border: none;
+  border-radius: 14px;
+  margin: 0 auto;
+  display: block;
+}
+
 /* --- Social Media Embeds on INDEX.HTML --- */
 @media (max-width: 900px) {
   .social-grid {
@@ -681,16 +693,5 @@ body {
     height: 420px !important;
     max-height: 420px !important;
   }
-
-  .shorts-embed-slot iframe {
-  width: 100%;
-  max-width: 245px;
-  height: 100%;
-  max-height: 405px;
-  border: none;
-  border-radius: 14px;
-  margin: 0 auto;
-  display: block;
- }
 }
 
