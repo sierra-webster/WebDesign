@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work With Me — .THE LAB by Elena Brooks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+
+  <!---- NAV BAR ---->
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <a href="Index.html" class="brand-mark"><span class="brand-dot">.</span>THE LAB</a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="Index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="content.html">Content</a>
+        <a href="partnership.html" aria-current="page">Work With Me</a>
+      </nav>
+
+      <a href="Index.html#newsletter" class="btn btn-pink-solid nav-cta">Follow Me</a>
+    </div>
+  </header>
+
+  <main class="partnership-main">
+
+    <!---- HERO: PARTNERSHIPS & CAMPAIGNS ---->
+    <div class="partnership-container">
+      <section class="partner-hero-card" aria-labelledby="partner-heading">
+        <div class="partner-hero-media">
+          <img
+            src="images/partnership1.jpg"
+            alt="Elena Brooks filming a beauty and lifestyle campaign at her studio desk with neon pink lighting"
+            class="tilted-photo"
+          />
+        </div>
+
+        <div class="partner-hero-copy">
+          <span class="tag tag-coral">Brand Collaborations</span>
+          <h1 id="partner-heading" class="partner-display-title">Partnerships &amp; <em>Campaigns</em></h1>
+          <p>
+            From <strong>sponsored short-form reels</strong> and <strong>YouTube integrations</strong> to bespoke <strong>UGC creative</strong> and <strong>long-term brand ambassadorships</strong>, I partner with beauty, lifestyle, tech, and cozy gaming brands to craft storytelling that feels genuine and converts.
+          </p>
+          <a href="#inquiry-form" class="btn btn-pink-solid">Start a Campaign →</a>
+        </div>
+      </section>
+    </div>
+
+    <!---- FULL-WIDTH AUDIENCE DEMOGRAPHICS BAR ---->
+    <section class="demographics-bar" aria-labelledby="demographics-heading">
+      <div class="demographics-inner">
+        <span class="tag tag-lavender">Audience &amp; Reach</span>
+        <h2 id="demographics-heading">Audience <em>Demographics</em></h2>
+        <p>
+          <strong>.THE LAB</strong> connects with an engaged, high-intent community of <strong>women ages 18–34 (78%)</strong> primarily based in the <strong>United States, Canada, and the UK (82%)</strong> who tune in for honest product testing, everyday beauty routines, desk &amp; creator setups, and travel inspiration—driving a <strong>6.4% average engagement rate</strong> across TikTok, Instagram Reels, and YouTube.
+        </p>
+      </div>
+    </section>
+
+    <div class="partnership-container">
+
+      <!---- 2-COLUMN PAST PROJECTS ---->
+      <section class="past-projects-grid" aria-label="Past Brand Projects">
+        <article class="project-card">
+          <span class="tag tag-mint">Past Project 1</span>
+          <h2>Glow &amp; Skin <em>Launch Edit</em></h2>
+          <p>
+            Partnered on a multi-platform <strong>3-part Reels &amp; TikTok series</strong> showcasing a morning dewy skin routine, pairing authentic wear-test check-ins with a custom storefront link that generated <strong>140K+ organic views</strong> and <strong>3.8x campaign ROI</strong>.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <span class="tag tag-coral">Past Project 2</span>
+          <h2>Cozy Studio <em>Desk Refresh</em></h2>
+          <p>
+            Produced a dedicated <strong>YouTube integration and vertical desk-tour reel</strong> highlighting everyday creator gear and lighting essentials, driving <strong>4,200+ tracked link clicks</strong> in the first 72 hours.
+          </p>
+        </article>
+      </section>
+
+      <!---- BRAND INQUIRY FORM ---->
+      <section id="inquiry-form" class="inquiry-card" aria-labelledby="inquiry-heading">
+        <div class="inquiry-header">
+          <span class="tag tag-mint">Let's Collaborate</span>
+          <h2 id="inquiry-heading">Brand <em>Inquiry Form</em></h2>
+          <p>
+            Share a few details about your upcoming launch or campaign and I will follow up with my current media kit and rates within <strong>24–48 hours</strong>.
+          </p>
+        </div>
+
+        <form class="inquiry-form" action="#" method="post">
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="brand-name">Brand or Agency Name</label>
+              <input type="text" id="brand-name" name="brand-name" placeholder="e.g., Lumina Beauty" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-name">Your Name &amp; Role</label>
+              <input type="text" id="contact-name" name="contact-name" placeholder="e.g., Maya Lin, Partnerships Lead" required />
+            </div>
+          </div>
+
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="contact-email">Work Email</label>
+              <input type="email" id="contact-email" name="contact-email" placeholder="maya@brand.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="campaign-type">Partnership Type</label>
+              <select id="campaign-type" name="campaign-type" required>
+                <option value="" disabled selected>Select a campaign format...</option>
+                <option value="reels-tiktok">Sponsored TikTok / Instagram Reel</option>
+                <option value="youtube">YouTube Integration / Podcast Feature</option>
+                <option value="ugc">Bespoke UGC Content Package</option>
+                <option value="ambassador">Long-Term Brand Ambassadorship</option>
+                <option value="gifting">PR / Product Gifting</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="campaign-details">Campaign Goals, Deliverables &amp; Timeline</label>
+            <textarea id="campaign-details" name="campaign-details" rows="5" placeholder="Tell me about your product, target launch window, deliverables, and estimated budget..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-pink-solid inquiry-submit">Send Campaign Inquiry →</button>
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="sandbox-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <span class="footer-name">Elena Brooks</span>
+        <a href="mailto:hello@elenabrooks.com" class="footer-email">hello@elenabrooks.com</a>
+      </div>
+
+      <p class="footer-legal">&copy; 2026 Elena Brooks. All rights reserved.</p>
+
+      <div class="footer-socials" aria-label="Social Media Links">
+        <a href="#instagram">Instagram</a>
+        <a href="#tiktok">TikTok</a>
+        <a href="#youtube">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

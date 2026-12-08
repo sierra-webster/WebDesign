@@ -1562,3 +1562,287 @@ body {
     margin: 0 auto;
   }
 }
+
+/* ---------------- PARTNERSHIP.HTML ----------------- */
+.partnership-main {
+  flex: 1;
+  width: 100%;
+  padding: 2.5rem 0 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.partnership-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+/* Hero Partnership Card */
+.partner-hero-card {
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(46, 125, 91, 0.25);
+  border-radius: 26px;
+  padding: 2.4rem;
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  align-items: center;
+  gap: 2.5rem;
+  box-shadow: 0 14px 34px rgba(42, 25, 34, 0.07);
+}
+
+.partner-hero-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem;
+}
+
+.tilted-photo {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 22px;
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 16px 32px rgba(42, 25, 34, 0.16);
+  transform: rotate(-2.5deg);
+  transition: transform 0.3s ease;
+}
+
+.partner-hero-card:hover .tilted-photo {
+  transform: rotate(-1deg) scale(1.015);
+}
+
+.partner-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.partner-display-title {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--ink-dark);
+}
+
+.partner-display-title em,
+.demographics-inner h2 em,
+.project-card h2 em,
+.inquiry-header h2 em {
+  font-style: italic;
+  color: var(--pink-bold);
+}
+
+.partner-hero-copy p {
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: var(--ink-muted);
+  margin-bottom: 0.35rem;
+}
+
+.partner-hero-copy strong,
+.demographics-inner strong,
+.project-card strong,
+.inquiry-header strong {
+  color: var(--ink-dark);
+  font-weight: 700;
+}
+
+/* Full-Width Audience Demographics Bar */
+.demographics-bar {
+  width: 100%;
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(46, 125, 91, 0.25);
+  border-bottom: 1px solid rgba(46, 125, 91, 0.25);
+  padding: 2.35rem 5%;
+  box-shadow: 0 10px 28px rgba(42, 25, 34, 0.05);
+}
+
+.demographics-inner {
+  max-width: 920px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.demographics-inner h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.demographics-inner p {
+  font-size: 1rem;
+  line-height: 1.72;
+  color: var(--ink-muted);
+}
+
+/* 2-Column Past Projects */
+.past-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.project-card {
+  background: var(--mint-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(46, 125, 91, 0.25);
+  border-radius: 22px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  box-shadow: 0 12px 28px rgba(42, 25, 34, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(46, 125, 91, 0.16);
+}
+
+.project-card h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+/* Brand Inquiry Form Card */
+.inquiry-card {
+  background: rgba(255, 245, 224, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 26px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  box-shadow: 0 14px 34px rgba(42, 25, 34, 0.07);
+}
+
+.inquiry-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.inquiry-header h2 {
+  font-family: 'FrauncesLocal', Georgia, serif;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.inquiry-header p {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-row-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.form-group label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.95rem;
+  color: var(--ink-dark);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(42, 25, 34, 0.14);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--pink-bold);
+  box-shadow: 0 0 0 3px rgba(214, 51, 132, 0.16);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.inquiry-submit {
+  align-self: center;
+  margin-top: 0.35rem;
+  padding-inline: 2.25rem;
+  cursor: pointer;
+  border: none;
+}
+
+@media (max-width: 900px) {
+  .partner-hero-card,
+  .past-projects-grid,
+  .form-row-two {
+    grid-template-columns: 1fr;
+  }
+
+  .tilted-photo {
+    max-width: 340px;
+  }
+}
