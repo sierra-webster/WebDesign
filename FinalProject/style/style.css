@@ -1585,10 +1585,10 @@ body {
 
 /* Hero Partnership Card */
 .partner-hero-card {
-  background: var(--mint-translucent);
+  background: rgba(255, 232, 236, 0.72);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(46, 125, 91, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.92);
   border-radius: 26px;
   padding: 2.4rem;
   display: grid;
