@@ -1875,3 +1875,136 @@ body {
     max-width: 340px;
   }
 }
+
+/* ------------------ MOBILE DEVICE STYLES ------------------- */
+/* Three-Line Menu Button (hidden on wide desktop) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(42, 25, 34, 0.14);
+  border-radius: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 999px;
+  background: var(--ink-dark);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.menu-toggle.is-open span:nth-child(1) {
+  transform: translateY(7.5px) rotate(45deg);
+}
+
+.menu-toggle.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.is-open span:nth-child(3) {
+  transform: translateY(-7.5px) rotate(-45deg);
+}
+
+/* Styles for tablets (600px - 1024px) */
+@media (min-width: 600px) and (max-width: 1024px) {
+  .navbar-inner {
+    flex-wrap: wrap;
+    gap: 0.85rem 1.25rem;
+  }
+
+  .past-projects-grid,
+  .reels-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .partner-hero-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .partner-hero-copy {
+    align-items: center;
+  }
+}
+
+/* Styles for mobile screens (up to 600px) */
+@media (max-width: 600px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .navbar-inner {
+    position: relative;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .brand-mark {
+    white-space: nowrap;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    order: 4;
+    padding: 0.85rem 1rem;
+    margin-top: 0.25rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(42, 25, 34, 0.12);
+    box-shadow: 0 12px 24px rgba(42, 25, 34, 0.08);
+    overflow-x: visible;
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 0.65rem 0.5rem;
+    white-space: nowrap;
+  }
+
+  .nav-cta {
+    white-space: nowrap;
+    padding: 0.6rem 1rem;
+    font-size: 0.88rem;
+  }
+
+  .partner-hero-card,
+  .past-projects-grid,
+  .reels-grid,
+  .form-row-two {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-hero-card,
+  .social-table-card,
+  .inquiry-card {
+    padding: 1.35rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+}
