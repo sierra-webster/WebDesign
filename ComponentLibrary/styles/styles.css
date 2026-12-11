@@ -7,12 +7,14 @@
    4. Showcase Page Layout (.lib-*)
    5. Tags & Badges (.comp-tag)
    6. Buttons (.comp-btn)
-   7. Card Grid (.comp-card-grid, .comp-card)
-   8. Social Media Highlights (.comp-social-grid, .comp-social-card)
-   9. Social Media & Analytics Table (.comp-table-wrap, .comp-table)
-   10. Forms — Newsletter & Partnership (.comp-form, .comp-contact-form)
-   11. Footer (.comp-footer)
-   12. Responsive Breakpoints
+   7. Project Card Grid (.comp-card-grid, .comp-card)
+   8. Featured Reels Grid (.reels-grid, .reel-card)
+   9. Social Media Table (.social-table-card, .social-table)
+   10. Audience Demographics Bar (.demographics-bar)
+   11. Past Projects Grid (.past-projects-grid, .project-card)
+   12. Forms — Newsletter & Brand Inquiry (.comp-form, .inquiry-card, .inquiry-form)
+   13. Footer (.comp-footer)
+   14. Responsive Breakpoints
    ========================================================================== */
 
 
@@ -46,7 +48,7 @@
   --radius-lg: 18px;
   --radius-pill: 999px;
   --shadow-soft: 0 8px 24px rgba(31, 25, 28, 0.05);
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 
@@ -239,7 +241,7 @@ body {
 }
 
 
-/* ---------- 7. CARD GRID (.comp-card-grid, .comp-card) ---------- */
+/* ---------- 7. PROJECT CARD GRID (.comp-card-grid, .comp-card) ---------- */
 .comp-card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -282,122 +284,267 @@ body {
 }
 
 
-/* ---------- 8. SOCIAL MEDIA HIGHLIGHTS (.comp-social-grid) ---------- */
-.comp-social-grid {
+/* ---------- 8. FEATURED REELS GRID (.reels-grid, .reel-card) ---------- */
+.reels-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 
-.comp-social-card {
+.reel-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: 1.25rem;
+  overflow: hidden;
   box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
 }
 
-.comp-social-card h3 {
-  font-size: 1.1rem;
-}
-
-.comp-embed-placeholder {
+.reel-frame {
   background-color: var(--bg-soft);
-  border: 1px dashed var(--border-subtle);
-  border-radius: var(--radius-md);
-  min-height: 220px;
-  padding: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  aspect-ratio: 9 / 12;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  text-align: center;
+  overflow: hidden;
+}
+
+.reel-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.reel-meta {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  flex-grow: 1;
+}
+
+.reel-meta h3 {
+  font-size: 1.12rem;
+}
+
+.reel-meta p {
   color: var(--text-muted);
   font-size: 0.9rem;
-  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  flex-grow: 1;
 }
 
 
-/* ---------- 9. SOCIAL MEDIA & ANALYTICS TABLE (.comp-table) ---------- */
-.comp-table-wrap {
+/* ---------- 9. SOCIAL MEDIA TABLE (.social-table-card, .social-table) ---------- */
+.social-table-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
   box-shadow: var(--shadow-soft);
-  overflow-x: auto;
 }
 
-.comp-table {
+.social-table-header {
+  margin-bottom: 1.25rem;
+}
+
+.social-table-header h2 {
+  font-size: 1.55rem;
+  margin-top: 0.45rem;
+}
+
+.social-table-header em {
+  font-style: italic;
+  color: var(--accent-primary);
+}
+
+.social-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.social-table {
   width: 100%;
   border-collapse: collapse;
   text-align: left;
-  font-size: 0.94rem;
+  font-size: 0.95rem;
 }
 
-.comp-table thead {
+.social-table thead {
   background-color: var(--bg-soft);
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.comp-table th,
-.comp-table td {
-  padding: 1rem 1.25rem;
+.social-table th,
+.social-table td {
+  padding: 0.95rem 1.25rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.comp-table th {
-  font-weight: 700;
-  color: var(--text-main);
-}
-
-.comp-table tbody tr:last-child td {
+.social-table tbody tr:last-child td {
   border-bottom: none;
 }
 
-.comp-table tbody tr:hover {
+.social-table tbody tr:hover {
   background-color: #fcf9fa;
 }
 
-
-/* ---------- 10. FORMS — NEWSLETTER & PARTNERSHIP (.comp-form) ---------- */
-.comp-forms-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 1.5rem;
-  align-items: start;
+.platform-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
 }
 
-.comp-form-card {
+.platform-icon-slot {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.platform-icon-slot img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.table-link {
+  color: var(--accent-primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.table-link:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- 10. AUDIENCE DEMOGRAPHICS BAR (.demographics-bar) ---------- */
+.demographics-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.demographics-inner {
+  max-width: 820px;
+}
+
+.demographics-inner h2 {
+  font-size: 1.55rem;
+  margin: 0.45rem 0 0.65rem;
+}
+
+.demographics-inner em {
+  font-style: italic;
+  color: var(--accent-primary);
+}
+
+.demographics-inner p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+
+/* ---------- 11. PAST PROJECTS GRID (.past-projects-grid, .project-card) ---------- */
+.past-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.project-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.project-media {
+  height: 200px;
+  background-color: var(--bg-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-body {
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.project-body h2 {
+  font-size: 1.2rem;
+}
+
+.project-body em {
+  font-style: italic;
+  color: var(--accent-primary);
+}
+
+.project-body p {
+  color: var(--text-muted);
+  font-size: 0.93rem;
+}
+
+
+/* ---------- 12. FORMS — NEWSLETTER & BRAND INQUIRY (.inquiry-card, .inquiry-form) ---------- */
+.comp-newsletter-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 1.5rem;
   box-shadow: var(--shadow-soft);
+  margin-bottom: 1.5rem;
 }
 
-.comp-form-card h3 {
+.comp-newsletter-card h3 {
   font-size: 1.15rem;
   margin-bottom: 0.35rem;
 }
 
-.comp-form-card p {
+.comp-newsletter-card p {
   color: var(--text-muted);
-  font-size: 0.9rem;
-  margin-bottom: 1.15rem;
+  font-size: 0.92rem;
+  margin-bottom: 1rem;
 }
 
-/* Inline Newsletter Form */
 .comp-form {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
+  max-width: 520px;
 }
 
 .comp-input {
-  flex: 1 1 210px;
+  flex: 1 1 220px;
   padding: 0.7rem 1rem;
   border-radius: var(--radius-pill);
   border: 1px solid var(--border-subtle);
@@ -405,43 +552,81 @@ body {
   font-size: 0.95rem;
 }
 
-/* Stacked Partnership / Inquiry Form */
-.comp-contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 0.95rem;
+/* Brand Inquiry Card & Form (from partnership.html) */
+.inquiry-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-soft);
 }
 
-.comp-field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
+.inquiry-header {
+  margin-bottom: 1.5rem;
 }
 
-.comp-field label {
-  font-size: 0.88rem;
+.inquiry-header h2 {
+  font-size: 1.6rem;
+  margin: 0.45rem 0 0.5rem;
+}
+
+.inquiry-header em {
+  font-style: italic;
+  color: var(--accent-primary);
+}
+
+.inquiry-header p {
+  color: var(--text-muted);
+  max-width: 680px;
+  font-size: 0.95rem;
+}
+
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.form-row-two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
   font-weight: 700;
 }
 
-.comp-field input,
-.comp-field select,
-.comp-field textarea {
+.form-group input,
+.form-group select,
+.form-group textarea {
   width: 100%;
-  padding: 0.7rem 0.95rem;
+  padding: 0.75rem 1rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-subtle);
   font-family: inherit;
-  font-size: 0.94rem;
+  font-size: 0.95rem;
   background-color: var(--bg-surface);
+  color: var(--text-main);
 }
 
-.comp-field textarea {
-  min-height: 95px;
+.form-group textarea {
   resize: vertical;
 }
 
+.inquiry-submit {
+  align-self: flex-start;
+}
 
-/* ---------- 11. FOOTER (.comp-footer) ---------- */
+
+/* ---------- 13. FOOTER (.comp-footer) ---------- */
 .comp-footer {
   background-color: var(--bg-surface);
   border-top: 1px solid var(--border-subtle);
@@ -468,11 +653,12 @@ body {
 }
 
 
-/* ---------- 12. RESPONSIVE BREAKPOINTS ---------- */
+/* ---------- 14. RESPONSIVE BREAKPOINTS ---------- */
 @media (max-width: 900px) {
   .comp-card-grid,
-  .comp-social-grid,
-  .comp-forms-grid {
+  .reels-grid,
+  .past-projects-grid,
+  .form-row-two {
     grid-template-columns: 1fr;
   }
 }

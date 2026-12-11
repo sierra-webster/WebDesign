@@ -4,8 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Component Library — Sierra Webster</title>
-  <!---------- STYLESHEET LINK ---------->
-  <link rel="stylesheet" href="styles/library.css" />
+  <!---------- GOOGLE FONTS & STYLESHEET LINK ---------->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/styles.css" />
 </head>
 <body>
 
@@ -17,8 +20,10 @@
         <a href="#tags">Tags</a>
         <a href="#buttons">Buttons</a>
         <a href="#cards">Cards</a>
-        <a href="#social-cards">Social Feed</a>
+        <a href="#reels">Reels</a>
         <a href="#social-table">Social Table</a>
+        <a href="#demographics">Demographics</a>
+        <a href="#past-projects">Past Projects</a>
         <a href="#forms">Forms</a>
       </nav>
     </div>
@@ -99,138 +104,302 @@
       </div>
     </section>
 
-    <!---------- COMPONENT 4: SOCIAL MEDIA FEED CARDS ---------->
-    <section id="social-cards" class="lib-section">
-      <h2 class="lib-section-title">Social Media Feed Cards</h2>
-      <div class="comp-social-grid">
+    <!---------- COMPONENT 4: 3-COLUMN REELS GRID (FROM FINAL PROJECT CONTENT PAGE) ---------->
+    <section id="reels" class="lib-section">
+      <h2 class="lib-section-title">Featured Reels Grid</h2>
+      <div class="reels-grid">
 
-        <!---------- YOUTUBE SHORTS CARD ---------->
-        <article class="comp-social-card">
-          <span class="comp-tag comp-tag--mint">YouTube Shorts</span>
-          <h3>Latest Short</h3>
-          <div class="comp-embed-placeholder">
-            <p>9:16 Short Video Embed Slot</p>
-            <a href="#" class="comp-btn comp-btn--outline">Watch on YouTube</a>
+        <!---------- REEL CARD 1: TRAVEL ---------->
+        <article class="reel-card">
+          <div class="reel-frame">
+            <iframe
+              src="https://www.tiktok.com/player/v1/7715457376375115022?embed_from=webapp_share&music_info=1&description=1&muted=1"
+              title="Weekend Getaway Diary TikTok Reel"
+              allow="fullscreen; encrypted-media;"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="reel-meta">
+            <span class="comp-tag comp-tag--mint">Travel</span>
+            <h3>Holiday Getaway Ideas</h3>
+            <p>Vertical video card with category badge, short caption, and direct action button.</p>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn--primary">Watch Reel →</a>
           </div>
         </article>
 
-        <!---------- TIKTOK CARD ---------->
-        <article class="comp-social-card">
-          <span class="comp-tag comp-tag--lavender">TikTok</span>
-          <h3>Trending Clip</h3>
-          <div class="comp-embed-placeholder">
-            <p>TikTok Creator Embed Slot</p>
-            <a href="#" class="comp-btn comp-btn--outline">View on TikTok</a>
+        <!---------- REEL CARD 2: BEAUTY ---------->
+        <article class="reel-card">
+          <div class="reel-frame">
+            <iframe
+              src="https://www.youtube.com/embed/tyMbrzWfVVQ"
+              title="Zendaya's Go-to Perfume"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="reel-meta">
+            <span class="comp-tag comp-tag--coral">Beauty</span>
+            <h3>Preferred Perfume</h3>
+            <p>YouTube Shorts embed card styled to align cleanly with surrounding social reels.</p>
+            <a href="https://www.youtube.com/watch?v=tyMbrzWfVVQ" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn--primary">Watch Reel →</a>
           </div>
         </article>
 
-        <!---------- INSTAGRAM CARD ---------->
-        <article class="comp-social-card">
-          <span class="comp-tag comp-tag--coral">Instagram</span>
-          <h3>Recent Reel &amp; Post</h3>
-          <div class="comp-embed-placeholder">
-            <p>Instagram Post / Reel Embed Slot</p>
-            <a href="#" class="comp-btn comp-btn--outline">View on Instagram</a>
+        <!---------- REEL CARD 3: GAMING ---------->
+        <article class="reel-card">
+          <div class="reel-frame">
+            <iframe
+              src="https://www.tiktok.com/player/v1/7666203065053105438?embed_from=webapp_share&music_info=1&description=1&muted=1"
+              title="Cozy Desk & Stream Setup TikTok Reel"
+              allow="fullscreen; encrypted-media;"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="reel-meta">
+            <span class="comp-tag comp-tag--lavender">Gaming</span>
+            <h3>Cozy Desk &amp; Stream Setup</h3>
+            <p>Consistent 3-column media grid pattern for short-form video highlights.</p>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn--primary">Watch Reel →</a>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!---------- COMPONENT 5: SOCIAL MEDIA PLATFORM TABLE ---------->
+    <!---------- COMPONENT 5: SOCIAL MEDIA TABLE (FROM FINAL PROJECT CONTENT PAGE) ---------->
     <section id="social-table" class="lib-section">
       <h2 class="lib-section-title">Social Media Table</h2>
-      <div class="comp-table-wrap">
-        <table class="comp-table">
-          <!---------- TABLE HEADER ---------->
-          <thead>
-            <tr>
-              <th scope="col">Platform</th>
-              <th scope="col">Handle</th>
-              <th scope="col">Content Focus</th>
-              <th scope="col">Posting Schedule</th>
-              <th scope="col">Status</th>
-            </tr>
-          </thead>
-          <!---------- TABLE BODY ---------->
-          <tbody>
-            <tr>
-              <td><strong>YouTube Shorts</strong></td>
-              <td>@thelabcreator</td>
-              <td>Quick editing tutorials &amp; behind-the-scenes</td>
-              <td>2x Weekly</td>
-              <td><span class="comp-tag comp-tag--mint">Active</span></td>
-            </tr>
-            <tr>
-              <td><strong>TikTok</strong></td>
-              <td>@thelabstudio</td>
-              <td>Short-form trends, day-in-the-life &amp; creative process</td>
-              <td>4x Weekly</td>
-              <td><span class="comp-tag comp-tag--lavender">Featured</span></td>
-            </tr>
-            <tr>
-              <td><strong>Instagram</strong></td>
-              <td>@thelab.social</td>
-              <td>Visual carousels, Reels &amp; brand partnerships</td>
-              <td>3x Weekly</td>
-              <td><span class="comp-tag comp-tag--coral">Open for Collabs</span></td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="social-table-card">
+        <div class="social-table-header">
+          <span class="comp-tag comp-tag--mint">Everywhere Online</span>
+          <h2>Connect <em>With Me</em></h2>
+        </div>
+
+        <div class="social-table-wrap">
+          <table class="social-table">
+            <!---------- TABLE HEADER ---------->
+            <thead>
+              <tr>
+                <th scope="col">Platform</th>
+                <th scope="col">Handle / Community</th>
+                <th scope="col">Link</th>
+              </tr>
+            </thead>
+            <!---------- TABLE BODY ---------->
+            <tbody>
+              <!---------- TIKTOK ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/tiktok.png" alt="TikTok icon" />
+                  </span>
+                  <span>TikTok</span>
+                </td>
+                <td>@elenabrookslab</td>
+                <td><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="table-link">Explore TikTok →</a></td>
+              </tr>
+
+              <!---------- INSTAGRAM ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/insta.png" alt="Instagram icon" />
+                  </span>
+                  <span>Instagram</span>
+                </td>
+                <td>@elenabrooks.lab</td>
+                <td><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="table-link">Explore Instagram →</a></td>
+              </tr>
+
+              <!---------- YOUTUBE ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/youtube.png" alt="YouTube icon" />
+                  </span>
+                  <span>YouTube</span>
+                </td>
+                <td>@TheLabByElena</td>
+                <td><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="table-link">Watch YouTube →</a></td>
+              </tr>
+
+              <!---------- PINTEREST ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/pintrest.png" alt="Pinterest icon" />
+                  </span>
+                  <span>Pinterest</span>
+                </td>
+                <td>@elenabrookslab</td>
+                <td><a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" class="table-link">Browse Boards →</a></td>
+              </tr>
+
+              <!---------- FACEBOOK ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/facebook.png" alt="Facebook icon" />
+                  </span>
+                  <span>Facebook</span>
+                </td>
+                <td>@elenabrookslab</td>
+                <td><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="table-link">Visit Facebook →</a></td>
+              </tr>
+
+              <!---------- TWITTER ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/twitter.png" alt="Twitter icon" />
+                  </span>
+                  <span>Twitter</span>
+                </td>
+                <td>@elenabrookslab</td>
+                <td><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="table-link">Follow on Twitter →</a></td>
+              </tr>
+
+              <!---------- EMAIL ROW ---------->
+              <tr>
+                <td class="platform-cell">
+                  <span class="platform-icon-slot">
+                    <img src="images/email.png" alt="Email icon" />
+                  </span>
+                  <span>Email</span>
+                </td>
+                <td>hello@elenabrooks.com</td>
+                <td><a href="mailto:hello@elenabrooks.com" class="table-link">Send Email →</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
-    <!---------- COMPONENT 6: FORMS (NEWSLETTER & PARTNERSHIP) ---------->
-    <section id="forms" class="lib-section">
-      <h2 class="lib-section-title">Forms</h2>
-      <div class="comp-forms-grid">
-
-        <!---------- NEWSLETTER SIGNUP FORM ---------->
-        <div class="comp-form-card">
-          <h3>Newsletter Signup Form</h3>
-          <p>Inline email capture form adapted from the Final Project homepage.</p>
-          <form class="comp-form" action="#" method="post">
-            <input type="email" class="comp-input" placeholder="Enter your email address" aria-label="Email address" required />
-            <button type="submit" class="comp-btn comp-btn--secondary">Subscribe</button>
-          </form>
+    <!---------- COMPONENT 6: AUDIENCE DEMOGRAPHICS BAR (FROM FINAL PROJECT PARTNERSHIP PAGE) ---------->
+    <section id="demographics" class="lib-section">
+      <h2 class="lib-section-title">Audience Demographics Bar</h2>
+      <div class="demographics-bar">
+        <div class="demographics-inner">
+          <span class="comp-tag comp-tag--lavender">Audience &amp; Reach</span>
+          <h2>Audience <em>Demographics</em></h2>
+          <p>
+            <strong>.THE LAB</strong> connects with an engaged, high-intent community of <strong>women ages 18–40</strong> primarily based in the <strong>United States, Canada, and the UK</strong> who tune in for honest product testing, everyday beauty routines, desk &amp; creator setups, and travel inspiration—driving a <strong>6% average engagement rate</strong> across TikTok, Instagram Reels, and YouTube.
+          </p>
         </div>
+      </div>
+    </section>
 
-        <!---------- PARTNERSHIP / WORK WITH ME FORM ---------->
-        <div class="comp-form-card">
-          <h3>Brand Partnership Inquiry Form</h3>
-          <p>Structured contact form for sponsorships, campaign inquiries, and media kit requests.</p>
-          <form class="comp-contact-form" action="#" method="post">
-            <div class="comp-field">
-              <label for="partner-name">Name or Brand</label>
-              <input id="partner-name" type="text" name="name" placeholder="Your name or company" required />
-            </div>
+    <!---------- COMPONENT 7: 2-COLUMN PAST PROJECTS GRID (FROM FINAL PROJECT PARTNERSHIP PAGE) ---------->
+    <section id="past-projects" class="lib-section">
+      <h2 class="lib-section-title">Past Projects Grid (2-Column)</h2>
+      <div class="past-projects-grid">
 
-            <div class="comp-field">
-              <label for="partner-email">Work Email</label>
-              <input id="partner-email" type="email" name="email" placeholder="you@brand.com" required />
-            </div>
+        <!---------- PAST PROJECT 1 ---------->
+        <article class="project-card">
+          <div class="project-media">
+            <img
+              src="images/social2.png"
+              alt="3D social media magnet attracting TikTok, Instagram, Facebook, and Twitter engagement"
+            />
+          </div>
+          <div class="project-body">
+            <span class="comp-tag comp-tag--mint">Past Project 1</span>
+            <h2>Past Campaign <em>Example 1</em></h2>
+            <p>
+              Partnering on a multi-platforms with <strong>Reels</strong> On <strong>Instagram</strong> and <strong>TikTok</strong>.
+            </p>
+          </div>
+        </article>
 
-            <div class="comp-field">
-              <label for="partner-type">Collaboration Type</label>
-              <select id="partner-type" name="collaboration">
-                <option value="sponsored-video">Sponsored Short / Reel</option>
-                <option value="ugc">UGC Content Package</option>
-                <option value="ambassador">Long-Term Brand Ambassador</option>
-              </select>
-            </div>
-
-            <div class="comp-field">
-              <label for="partner-message">Project Details</label>
-              <textarea id="partner-message" name="message" placeholder="Share campaign timeline and deliverables..."></textarea>
-            </div>
-
-            <div>
-              <button type="submit" class="comp-btn comp-btn--primary">Send Inquiry</button>
-            </div>
-          </form>
-        </div>
+        <!---------- PAST PROJECT 2 ---------->
+        <article class="project-card">
+          <div class="project-media">
+            <img
+              src="images/socialmedia.jpg"
+              alt="Social media campaign visual representing multi-platform brand partnerships"
+            />
+          </div>
+          <div class="project-body">
+            <span class="comp-tag comp-tag--coral">Past Project 2</span>
+            <h2>Past Campaign <em>Example 2</em></h2>
+            <p>
+              Producing dedicated content for products and lifestyle brands with a <strong>long-term ambassadorship</strong> partnership.
+            </p>
+          </div>
+        </article>
 
       </div>
+    </section>
+
+    <!---------- COMPONENT 8: FORMS — NEWSLETTER & BRAND INQUIRY (FROM FINAL PROJECT) ---------->
+    <section id="forms" class="lib-section">
+      <h2 class="lib-section-title">Forms</h2>
+
+      <!---------- NEWSLETTER SIGNUP FORM ---------->
+      <div class="comp-newsletter-card">
+        <h3>Newsletter Signup Form</h3>
+        <p>Inline email capture form for updates and subscriber lists.</p>
+        <form class="comp-form" action="#" method="post">
+          <input type="email" class="comp-input" placeholder="Enter your email address" aria-label="Email address" required />
+          <button type="submit" class="comp-btn comp-btn--secondary">Subscribe</button>
+        </form>
+      </div>
+
+      <!---------- BRAND INQUIRY FORM (FROM PARTNERSHIP PAGE) ---------->
+      <div id="inquiry-form" class="inquiry-card">
+        <div class="inquiry-header">
+          <span class="comp-tag comp-tag--mint">Let's Collaborate</span>
+          <h2>Brand <em>Inquiry Form</em></h2>
+          <p>
+            Share a few details about your upcoming launch or campaign and I will follow up with my current media kit and rates within <strong>24–48 hours</strong>.
+          </p>
+        </div>
+
+        <form class="inquiry-form" action="#" method="post">
+          <!---------- ROW 1: BRAND NAME & CONTACT NAME ---------->
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="brand-name">Brand or Agency Name</label>
+              <input type="text" id="brand-name" name="brand-name" placeholder="Company Name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-name">Your Name &amp; Role</label>
+              <input type="text" id="contact-name" name="contact-name" placeholder="e.g., Your Name, Partnerships Lead" required />
+            </div>
+          </div>
+
+          <!---------- ROW 2: WORK EMAIL & PARTNERSHIP TYPE ---------->
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="contact-email">Work Email</label>
+              <input type="email" id="contact-email" name="contact-email" placeholder="name@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="campaign-type">Partnership Type</label>
+              <select id="campaign-type" name="campaign-type" required>
+                <option value="" disabled selected>Select a campaign format...</option>
+                <option value="reels-tiktok">Sponsored TikTok / Instagram Reel</option>
+                <option value="youtube">YouTube Integration / Podcast Feature</option>
+                <option value="ugc">Bespoke UGC Content Package</option>
+                <option value="ambassador">Long-Term Brand Ambassadorship</option>
+                <option value="gifting">PR / Product Gifting</option>
+              </select>
+            </div>
+          </div>
+
+          <!---------- CAMPAIGN DETAILS TEXTAREA ---------->
+          <div class="form-group">
+            <label for="campaign-details">Campaign Goals, Deliverables &amp; Timeline</label>
+            <textarea id="campaign-details" name="campaign-details" rows="5" placeholder="Tell me about what I can help you achieve with this partnership..." required></textarea>
+          </div>
+
+          <button type="submit" class="comp-btn comp-btn--primary inquiry-submit">Send Campaign Inquiry →</button>
+        </form>
+      </div>
+
     </section>
 
   </main>
