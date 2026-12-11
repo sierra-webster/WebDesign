@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Component Library — Sierra Webster</title>
+  <title>Component Library — Reusable UI System</title>
   <!---------- GOOGLE FONTS & STYLESHEET LINK ---------->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,11 +19,19 @@
       <nav class="comp-nav-links" aria-label="Component Library Navigation">
         <a href="#tags">Tags</a>
         <a href="#buttons">Buttons</a>
+        <a href="#split-hero">Hero</a>
+        <a href="#filter-bar">Filters</a>
         <a href="#cards">Cards</a>
+        <a href="#categories">Categories</a>
         <a href="#reels">Reels</a>
+        <a href="#video-card">Video</a>
         <a href="#social-table">Social Table</a>
-        <a href="#demographics">Demographics</a>
-        <a href="#past-projects">Past Projects</a>
+        <a href="#demographics">Overview</a>
+        <a href="#past-projects">Projects</a>
+        <a href="#split-feature">Story</a>
+        <a href="#staff">Staff</a>
+        <a href="#contact">Contact</a>
+        <a href="#resource-cta">CTA</a>
         <a href="#forms">Forms</a>
       </nav>
     </div>
@@ -36,7 +44,7 @@
     <section class="lib-hero">
       <span class="comp-tag comp-tag--lavender">UI Components</span>
       <h1>Reusable Web Components</h1>
-      <p>A clean set of interface components built for reuse across coursework, Final Project pages, and portfolio hubs.</p>
+      <p>This is an example of a modular component library. Copy any section below and replace the placeholder text, links, and images for future projects.</p>
     </section>
 
     <!---------- COMPONENT 1: TAGS & BADGES ---------->
@@ -44,9 +52,9 @@
       <h2 class="lib-section-title">Tags &amp; Badges</h2>
       <div class="lib-preview-box">
         <div class="comp-tag-group">
-          <span class="comp-tag comp-tag--mint">Mint Badge</span>
-          <span class="comp-tag comp-tag--lavender">Lavender Badge</span>
-          <span class="comp-tag comp-tag--coral">Coral Badge</span>
+          <span class="comp-tag comp-tag--mint">Category Tag</span>
+          <span class="comp-tag comp-tag--lavender">Status Tag</span>
+          <span class="comp-tag comp-tag--coral">Highlight Tag</span>
         </div>
       </div>
     </section>
@@ -56,14 +64,88 @@
       <h2 class="lib-section-title">Buttons</h2>
       <div class="lib-preview-box">
         <div class="comp-btn-group">
-          <a href="#" class="comp-btn comp-btn--primary">Primary Button</a>
-          <a href="#" class="comp-btn comp-btn--secondary">Secondary Button</a>
-          <a href="#" class="comp-btn comp-btn--outline">Outline Button</a>
+          <a href="#" class="comp-btn comp-btn--primary">Primary Action</a>
+          <a href="#" class="comp-btn comp-btn--secondary">Secondary Action</a>
+          <a href="#" class="comp-btn comp-btn--outline">Outline Action</a>
         </div>
       </div>
     </section>
 
-    <!---------- COMPONENT 3: 3-COLUMN CARD GRID ---------->
+    <!---------- COMPONENT 3: SPLIT HERO WITH STICKER OVERLAYS ---------->
+    <section id="split-hero" class="lib-section">
+      <h2 class="lib-section-title">Split Hero with Floating Stickers</h2>
+      <div class="split-hero">
+
+        <!---------- LEFT COLUMN: HEADLINE & DUAL BUTTONS ---------->
+        <div class="split-hero-copy">
+          <span class="comp-tag comp-tag--lavender">Featured Intro</span>
+          <h3>Example Hero Headline Goes Here</h3>
+          <p>
+            This is an example hero introduction block with an eyebrow tag, bold display title, short summary paragraph, and dual call-to-action buttons.
+          </p>
+          <div class="comp-btn-group">
+            <a href="#" class="comp-btn comp-btn--primary">Primary Action →</a>
+            <a href="#" class="comp-btn comp-btn--outline">Secondary Action</a>
+          </div>
+        </div>
+
+        <!---------- RIGHT COLUMN: IMAGE WITH FLOATING STICKERS ---------->
+        <div class="sticker-card">
+          <img src="images/background.jpeg" alt="Example hero visual preview" />
+          <div class="hero-sticker hero-sticker--top">
+            <span>HIGHLIGHT ONE</span>
+            <strong>Example sticker note.</strong>
+          </div>
+          <div class="hero-sticker hero-sticker--bottom">
+            <span>HIGHLIGHT TWO</span>
+            <strong>Second callout badge.</strong>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 4: SEARCH & MULTI-FILTER TOOLBAR ---------->
+    <section id="filter-bar" class="lib-section">
+      <h2 class="lib-section-title">Search &amp; Multi-Filter Toolbar</h2>
+      <form class="filter-toolbar" action="#" method="get">
+        <span class="filter-toolbar-label">Refine Your Search</span>
+        <div class="filter-toolbar-row">
+
+          <!---------- KEYWORD SEARCH INPUT ---------->
+          <div class="form-group">
+            <label for="lib-search-input">Search Keywords</label>
+            <input type="text" id="lib-search-input" name="q" placeholder="This is an example search input..." />
+          </div>
+
+          <!---------- FILTER DROPDOWN 1 ---------->
+          <div class="form-group">
+            <label for="lib-filter-one">Category Filter</label>
+            <select id="lib-filter-one" name="category">
+              <option value="all">All Categories</option>
+              <option value="cat-1">Example Option 1</option>
+              <option value="cat-2">Example Option 2</option>
+            </select>
+          </div>
+
+          <!---------- FILTER DROPDOWN 2 ---------->
+          <div class="form-group">
+            <label for="lib-filter-two">Sort / Size Filter</label>
+            <select id="lib-filter-two" name="sort">
+              <option value="default">Any Option</option>
+              <option value="opt-a">Example Choice A</option>
+              <option value="opt-b">Example Choice B</option>
+            </select>
+          </div>
+
+          <!---------- RESET BUTTON ---------->
+          <button type="reset" class="comp-btn comp-btn--outline">Clear Filters</button>
+
+        </div>
+      </form>
+    </section>
+
+    <!---------- COMPONENT 5: 3-COLUMN CARD GRID ---------->
     <section id="cards" class="lib-section">
       <h2 class="lib-section-title">Project Cards (3-Column Grid)</h2>
       <div class="comp-card-grid">
@@ -72,10 +154,10 @@
         <article class="comp-card">
           <div class="comp-card-media"></div>
           <div class="comp-card-body">
-            <span class="comp-tag comp-tag--mint">Component</span>
-            <h3>Card One</h3>
-            <p>Reusable card layout with optional preview area, badge, short summary, and action button.</p>
-            <a href="#" class="comp-btn comp-btn--outline">Learn More</a>
+            <span class="comp-tag comp-tag--mint">Category One</span>
+            <h3>Example Card Title 1</h3>
+            <p>This is an example of a short card description. Swap this text out to summarize a project, article, or service.</p>
+            <a href="#" class="comp-btn comp-btn--outline">View Details →</a>
           </div>
         </article>
 
@@ -83,10 +165,10 @@
         <article class="comp-card">
           <div class="comp-card-media"></div>
           <div class="comp-card-body">
-            <span class="comp-tag comp-tag--lavender">Component</span>
-            <h3>Card Two</h3>
-            <p>Designed to sit side-by-side on desktop screens and stack cleanly on mobile devices.</p>
-            <a href="#" class="comp-btn comp-btn--outline">Learn More</a>
+            <span class="comp-tag comp-tag--lavender">Category Two</span>
+            <h3>Example Card Title 2</h3>
+            <p>This is an example of a second card in a responsive three-column grid that stacks on smaller screens.</p>
+            <a href="#" class="comp-btn comp-btn--outline">View Details →</a>
           </div>
         </article>
 
@@ -94,85 +176,160 @@
         <article class="comp-card">
           <div class="comp-card-media"></div>
           <div class="comp-card-body">
-            <span class="comp-tag comp-tag--coral">Component</span>
-            <h3>Card Three</h3>
-            <p>Copy any .comp-card block into another page and update its title, text, and link.</p>
-            <a href="#" class="comp-btn comp-btn--outline">Learn More</a>
+            <span class="comp-tag comp-tag--coral">Category Three</span>
+            <h3>Example Card Title 3</h3>
+            <p>This is an example of a third card block ready to duplicate or customize for future pages.</p>
+            <a href="#" class="comp-btn comp-btn--outline">View Details →</a>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!---------- COMPONENT 4: 3-COLUMN REELS GRID (FROM FINAL PROJECT CONTENT PAGE) ---------->
+    <!---------- COMPONENT 6: PASTEL CATEGORY CARDS WITH PILL TAGS ---------->
+    <section id="categories" class="lib-section">
+      <h2 class="lib-section-title">Pastel Category Cards with Pill Tags</h2>
+      <div class="category-grid">
+
+        <!---------- CATEGORY CARD 1 ---------->
+        <article class="category-card category-card--lavender">
+          <div class="category-badge-circle" aria-hidden="true">✦</div>
+          <span class="comp-tag comp-tag--lavender">Category 01</span>
+          <h3>Example Category One</h3>
+          <p>This is an example description for a tinted category card with sub-topic pill tags.</p>
+          <div class="category-pills">
+            <span class="category-pill">Subtag One</span>
+            <span class="category-pill">Subtag Two</span>
+          </div>
+          <a href="#" class="table-link">Explore Category →</a>
+        </article>
+
+        <!---------- CATEGORY CARD 2 ---------->
+        <article class="category-card category-card--mint">
+          <div class="category-badge-circle" aria-hidden="true">★</div>
+          <span class="comp-tag comp-tag--mint">Category 02</span>
+          <h3>Example Category Two</h3>
+          <p>This is an example description for a second tinted card variation using your mint palette.</p>
+          <div class="category-pills">
+            <span class="category-pill">Subtag One</span>
+            <span class="category-pill">Subtag Two</span>
+          </div>
+          <a href="#" class="table-link">Explore Category →</a>
+        </article>
+
+        <!---------- CATEGORY CARD 3 ---------->
+        <article class="category-card category-card--coral">
+          <div class="category-badge-circle" aria-hidden="true">♥</div>
+          <span class="comp-tag comp-tag--coral">Category 03</span>
+          <h3>Example Category Three</h3>
+          <p>This is an example description for a third tinted card variation using your coral palette.</p>
+          <div class="category-pills">
+            <span class="category-pill">Subtag One</span>
+            <span class="category-pill">Subtag Two</span>
+          </div>
+          <a href="#" class="table-link">Explore Category →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 7: 3-COLUMN REELS GRID ---------->
     <section id="reels" class="lib-section">
       <h2 class="lib-section-title">Featured Reels Grid</h2>
       <div class="reels-grid">
 
-        <!---------- REEL CARD 1: TRAVEL ---------->
+        <!---------- REEL CARD 1 ---------->
         <article class="reel-card">
           <div class="reel-frame">
             <iframe
               src="https://www.tiktok.com/player/v1/7715457376375115022?embed_from=webapp_share&music_info=1&description=1&muted=1"
-              title="Weekend Getaway Diary TikTok Reel"
+              title="Example Vertical Video Embed 1"
               allow="fullscreen; encrypted-media;"
               allowfullscreen>
             </iframe>
           </div>
           <div class="reel-meta">
-            <span class="comp-tag comp-tag--mint">Travel</span>
-            <h3>Holiday Getaway Ideas</h3>
-            <p>Vertical video card with category badge, short caption, and direct action button.</p>
-            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn--primary">Watch Reel →</a>
+            <span class="comp-tag comp-tag--mint">Topic One</span>
+            <h3>Example Video Title 1</h3>
+            <p>This is an example caption for a vertical short-form video embed card.</p>
+            <a href="#" class="comp-btn comp-btn--primary">Watch Clip →</a>
           </div>
         </article>
 
-        <!---------- REEL CARD 2: BEAUTY ---------->
+        <!---------- REEL CARD 2 ---------->
         <article class="reel-card">
           <div class="reel-frame">
             <iframe
               src="https://www.youtube.com/embed/tyMbrzWfVVQ"
-              title="Zendaya's Go-to Perfume"
+              title="Example Vertical Video Embed 2"
               allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowfullscreen>
             </iframe>
           </div>
           <div class="reel-meta">
-            <span class="comp-tag comp-tag--coral">Beauty</span>
-            <h3>Preferred Perfume</h3>
-            <p>YouTube Shorts embed card styled to align cleanly with surrounding social reels.</p>
-            <a href="https://www.youtube.com/watch?v=tyMbrzWfVVQ" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn--primary">Watch Reel →</a>
+            <span class="comp-tag comp-tag--coral">Topic Two</span>
+            <h3>Example Video Title 2</h3>
+            <p>This is an example caption for a second featured clip or short-form tutorial.</p>
+            <a href="#" class="comp-btn comp-btn--primary">Watch Clip →</a>
           </div>
         </article>
 
-        <!---------- REEL CARD 3: GAMING ---------->
+        <!---------- REEL CARD 3 ---------->
         <article class="reel-card">
           <div class="reel-frame">
             <iframe
               src="https://www.tiktok.com/player/v1/7666203065053105438?embed_from=webapp_share&music_info=1&description=1&muted=1"
-              title="Cozy Desk & Stream Setup TikTok Reel"
+              title="Example Vertical Video Embed 3"
               allow="fullscreen; encrypted-media;"
               allowfullscreen>
             </iframe>
           </div>
           <div class="reel-meta">
-            <span class="comp-tag comp-tag--lavender">Gaming</span>
-            <h3>Cozy Desk &amp; Stream Setup</h3>
-            <p>Consistent 3-column media grid pattern for short-form video highlights.</p>
-            <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="comp-btn comp-btn--primary">Watch Reel →</a>
+            <span class="comp-tag comp-tag--lavender">Topic Three</span>
+            <h3>Example Video Title 3</h3>
+            <p>This is an example caption for a third video highlight in the grid.</p>
+            <a href="#" class="comp-btn comp-btn--primary">Watch Clip →</a>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!---------- COMPONENT 5: SOCIAL MEDIA TABLE (FROM FINAL PROJECT CONTENT PAGE) ---------->
+    <!---------- COMPONENT 8: CARD WITH LOCAL VIDEO ---------->
+    <section id="video-card" class="lib-section">
+      <h2 class="lib-section-title">Card with Local Video</h2>
+      <article class="video-feature-card">
+
+        <!---------- LOCAL MP4 PLAYER SLOT ---------->
+        <div class="video-local-wrap">
+          <video
+            src="images/media/infovid.mp4"
+            controls
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          ></video>
+        </div>
+
+        <!---------- VIDEO DESCRIPTION & ACTION ---------->
+        <div class="video-feature-body">
+          <span class="comp-tag comp-tag--lavender">Local Video</span>
+          <h3>Example Video Feature Title</h3>
+          <p>This is an example description paired with a local MP4 video file. Replace the text, tag, or button link for future projects.</p>
+          <a href="#" class="comp-btn comp-btn--secondary">Learn More →</a>
+        </div>
+
+      </article>
+    </section>
+
+    <!---------- COMPONENT 9: SOCIAL MEDIA TABLE ---------->
     <section id="social-table" class="lib-section">
       <h2 class="lib-section-title">Social Media Table</h2>
       <div class="social-table-card">
         <div class="social-table-header">
-          <span class="comp-tag comp-tag--mint">Everywhere Online</span>
-          <h2>Connect <em>With Me</em></h2>
+          <span class="comp-tag comp-tag--mint">Social Directory</span>
+          <h2>Connect <em>Online</em></h2>
         </div>
 
         <div class="social-table-wrap">
@@ -181,7 +338,7 @@
             <thead>
               <tr>
                 <th scope="col">Platform</th>
-                <th scope="col">Handle / Community</th>
+                <th scope="col">Handle / Contact</th>
                 <th scope="col">Link</th>
               </tr>
             </thead>
@@ -195,8 +352,8 @@
                   </span>
                   <span>TikTok</span>
                 </td>
-                <td>@elenabrookslab</td>
-                <td><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="table-link">Explore TikTok →</a></td>
+                <td>@janedoe</td>
+                <td><a href="#" class="table-link">Visit Profile →</a></td>
               </tr>
 
               <!---------- INSTAGRAM ROW ---------->
@@ -207,8 +364,8 @@
                   </span>
                   <span>Instagram</span>
                 </td>
-                <td>@elenabrooks.lab</td>
-                <td><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="table-link">Explore Instagram →</a></td>
+                <td>@janedoe.studio</td>
+                <td><a href="#" class="table-link">Visit Profile →</a></td>
               </tr>
 
               <!---------- YOUTUBE ROW ---------->
@@ -219,8 +376,8 @@
                   </span>
                   <span>YouTube</span>
                 </td>
-                <td>@TheLabByElena</td>
-                <td><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="table-link">Watch YouTube →</a></td>
+                <td>@JaneDoeChannel</td>
+                <td><a href="#" class="table-link">Watch Channel →</a></td>
               </tr>
 
               <!---------- PINTEREST ROW ---------->
@@ -231,8 +388,8 @@
                   </span>
                   <span>Pinterest</span>
                 </td>
-                <td>@elenabrookslab</td>
-                <td><a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" class="table-link">Browse Boards →</a></td>
+                <td>@janedoe</td>
+                <td><a href="#" class="table-link">Browse Boards →</a></td>
               </tr>
 
               <!---------- FACEBOOK ROW ---------->
@@ -243,8 +400,8 @@
                   </span>
                   <span>Facebook</span>
                 </td>
-                <td>@elenabrookslab</td>
-                <td><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="table-link">Visit Facebook →</a></td>
+                <td>@janedoepage</td>
+                <td><a href="#" class="table-link">Visit Page →</a></td>
               </tr>
 
               <!---------- TWITTER ROW ---------->
@@ -253,10 +410,10 @@
                   <span class="platform-icon-slot">
                     <img src="images/twitter.png" alt="Twitter icon" />
                   </span>
-                  <span>Twitter</span>
+                  <span>Twitter / X</span>
                 </td>
-                <td>@elenabrookslab</td>
-                <td><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="table-link">Follow on Twitter →</a></td>
+                <td>@janedoe</td>
+                <td><a href="#" class="table-link">Follow Updates →</a></td>
               </tr>
 
               <!---------- EMAIL ROW ---------->
@@ -267,8 +424,8 @@
                   </span>
                   <span>Email</span>
                 </td>
-                <td>hello@elenabrooks.com</td>
-                <td><a href="mailto:hello@elenabrooks.com" class="table-link">Send Email →</a></td>
+                <td>email@example.com</td>
+                <td><a href="mailto:email@example.com" class="table-link">Send Email →</a></td>
               </tr>
             </tbody>
           </table>
@@ -276,21 +433,21 @@
       </div>
     </section>
 
-    <!---------- COMPONENT 6: AUDIENCE DEMOGRAPHICS BAR (FROM FINAL PROJECT PARTNERSHIP PAGE) ---------->
+    <!---------- COMPONENT 10: AUDIENCE DEMOGRAPHICS / OVERVIEW BAR ---------->
     <section id="demographics" class="lib-section">
-      <h2 class="lib-section-title">Audience Demographics Bar</h2>
+      <h2 class="lib-section-title">Audience Demographics / Overview Bar</h2>
       <div class="demographics-bar">
         <div class="demographics-inner">
-          <span class="comp-tag comp-tag--lavender">Audience &amp; Reach</span>
-          <h2>Audience <em>Demographics</em></h2>
+          <span class="comp-tag comp-tag--lavender">Overview &amp; Metrics</span>
+          <h2>Section <em>Highlight Bar</em></h2>
           <p>
-            <strong>.THE LAB</strong> connects with an engaged, high-intent community of <strong>women ages 18–40</strong> primarily based in the <strong>United States, Canada, and the UK</strong> who tune in for honest product testing, everyday beauty routines, desk &amp; creator setups, and travel inspiration—driving a <strong>6% average engagement rate</strong> across TikTok, Instagram Reels, and YouTube.
+            This is an example of a full-width summary callout. Use this block to share <strong>audience demographics</strong>, <strong>key project statistics</strong>, or a <strong>brand mission statement</strong> with highlighted terms.
           </p>
         </div>
       </div>
     </section>
 
-    <!---------- COMPONENT 7: 2-COLUMN PAST PROJECTS GRID (FROM FINAL PROJECT PARTNERSHIP PAGE) ---------->
+    <!---------- COMPONENT 11: 2-COLUMN PAST PROJECTS GRID ---------->
     <section id="past-projects" class="lib-section">
       <h2 class="lib-section-title">Past Projects Grid (2-Column)</h2>
       <div class="past-projects-grid">
@@ -298,16 +455,13 @@
         <!---------- PAST PROJECT 1 ---------->
         <article class="project-card">
           <div class="project-media">
-            <img
-              src="images/social2.png"
-              alt="3D social media magnet attracting TikTok, Instagram, Facebook, and Twitter engagement"
-            />
+            <img src="images/social2.png" alt="Example project graphic 1" />
           </div>
           <div class="project-body">
-            <span class="comp-tag comp-tag--mint">Past Project 1</span>
-            <h2>Past Campaign <em>Example 1</em></h2>
+            <span class="comp-tag comp-tag--mint">Case Study 01</span>
+            <h2>Example Project <em>Title One</em></h2>
             <p>
-              Partnering on a multi-platforms with <strong>Reels</strong> On <strong>Instagram</strong> and <strong>TikTok</strong>.
+              This is an example summary describing a <strong>past collaboration</strong>, key deliverables, and final results.
             </p>
           </div>
         </article>
@@ -315,16 +469,13 @@
         <!---------- PAST PROJECT 2 ---------->
         <article class="project-card">
           <div class="project-media">
-            <img
-              src="images/socialmedia.jpg"
-              alt="Social media campaign visual representing multi-platform brand partnerships"
-            />
+            <img src="images/socialmedia.jpg" alt="Example project graphic 2" />
           </div>
           <div class="project-body">
-            <span class="comp-tag comp-tag--coral">Past Project 2</span>
-            <h2>Past Campaign <em>Example 2</em></h2>
+            <span class="comp-tag comp-tag--coral">Case Study 02</span>
+            <h2>Example Project <em>Title Two</em></h2>
             <p>
-              Producing dedicated content for products and lifestyle brands with a <strong>long-term ambassadorship</strong> partnership.
+              This is an example summary for a second featured project with an image banner and bold keyword highlights.
             </p>
           </div>
         </article>
@@ -332,71 +483,236 @@
       </div>
     </section>
 
-    <!---------- COMPONENT 8: FORMS — NEWSLETTER & BRAND INQUIRY (FROM FINAL PROJECT) ---------->
+    <!---------- COMPONENT 12: SPLIT STORY & TEAM SPOTLIGHT ---------->
+    <section id="split-feature" class="lib-section">
+      <h2 class="lib-section-title">Split Story &amp; Team Spotlight</h2>
+      <div class="split-feature-grid">
+
+        <!---------- LEFT PANEL: MISSION & FEATURE LIST ---------->
+        <article class="story-panel">
+          <span class="comp-tag comp-tag--mint">Our Mission</span>
+          <h3>Example Story &amp; Overview</h3>
+          <p>
+            This is an example of a two-column story panel. Use it to introduce a project, explain your purpose, or outline what visitors can do on the site.
+          </p>
+          <ul class="story-checklist">
+            <li>This is an example of a highlighted feature or benefit item.</li>
+            <li>Swap this bullet out with a second key takeaway or workflow.</li>
+            <li>Keep items short so the two columns stay balanced on desktop.</li>
+          </ul>
+        </article>
+
+        <!---------- RIGHT PANEL: MASCOT / TEAM SPOTLIGHT ---------->
+        <aside class="team-spotlight">
+          <span class="comp-tag comp-tag--lavender">Team Spotlight</span>
+          <div class="team-spotlight-media">
+            <img src="images/banner.jpg" alt="Example team or spotlight banner image" />
+          </div>
+          <h3>Example Crew / Studio</h3>
+          <p>This is an example spotlight card for a team, mascot, or featured group.</p>
+          <div class="team-pills">
+            <span class="team-pill">Jane Doe (Role One)</span>
+            <span class="team-pill">John Smith (Role Two)</span>
+          </div>
+          <a href="#" class="comp-btn comp-btn--primary">Learn More →</a>
+        </aside>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 13: STAFF MEMBERS CARD GRID ---------->
+    <section id="staff" class="lib-section">
+      <h2 class="lib-section-title">Staff Members Card Grid</h2>
+      <div class="staff-grid">
+
+        <!---------- STAFF MEMBER 1 ---------->
+        <article class="staff-card">
+          <img src="images/sierraminesinger.jpeg" alt="Team member portrait placeholder" class="staff-avatar" />
+          <span class="comp-tag comp-tag--lavender">Department</span>
+          <h3>Jane Doe</h3>
+          <span class="staff-role">Job Title / Role</span>
+          <p>This is an example bio for a team member. Replace with their specialty, background, or contact note.</p>
+        </article>
+
+        <!---------- STAFF MEMBER 2 ---------->
+        <article class="staff-card">
+          <img src="images/wildflowers-square.png" alt="Team member portrait placeholder" class="staff-avatar" />
+          <span class="comp-tag comp-tag--mint">Department</span>
+          <h3>John Smith</h3>
+          <span class="staff-role">Job Title / Role</span>
+          <p>This is an example bio for a second staff card in a balanced three-column team directory.</p>
+        </article>
+
+        <!---------- STAFF MEMBER 3 ---------->
+        <article class="staff-card">
+          <img src="images/banner.jpg" alt="Team member portrait placeholder" class="staff-avatar" />
+          <span class="comp-tag comp-tag--coral">Department</span>
+          <h3>Alex Taylor</h3>
+          <span class="staff-role">Job Title / Role</span>
+          <p>This is an example bio for a third team member. Swap the circular avatar image path anytime.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 14: CONTACT DETAILS CARD ---------->
+    <section id="contact" class="lib-section">
+      <h2 class="lib-section-title">Contact Details Card</h2>
+      <div class="contact-card">
+
+        <!---------- LEFT COLUMN: SUMMARY & CTA ---------->
+        <div class="contact-copy">
+          <span class="comp-tag comp-tag--mint">Contact Info</span>
+          <h3>Direct Contact Card</h3>
+          <p>This is an example contact block. Use it on an About, Contact, or Footer section to display key business details.</p>
+          <a href="mailto:email@example.com" class="comp-btn comp-btn--primary">Email Us →</a>
+        </div>
+
+        <!---------- RIGHT COLUMN: STRUCTURED DETAILS LIST ---------->
+        <ul class="contact-list">
+          <li>
+            <strong>Email</strong>
+            email@example.com
+          </li>
+          <li>
+            <strong>Phone</strong>
+            (555) 123-4567
+          </li>
+          <li>
+            <strong>Location</strong>
+            City, State / Remote
+          </li>
+          <li>
+            <strong>Hours</strong>
+            Mon – Fri, 9:00 AM – 5:00 PM
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 15: RESOURCE / APP DOWNLOAD CTA CARD ---------->
+    <section id="resource-cta" class="lib-section">
+      <h2 class="lib-section-title">Resource / App Download CTA Card</h2>
+      <div class="resource-cta-card">
+        <img src="images/email.png" alt="Example resource icon badge" class="badge-newsletter-icon" />
+        <h3>Example Resource &amp; Download CTA</h3>
+        <p>
+          This is an example call-to-action card for external tools, downloadable guides, or partner links with two side-by-side buttons.
+        </p>
+        <div class="comp-btn-group">
+          <a href="#" class="comp-btn comp-btn--primary">Primary Link →</a>
+          <a href="#" class="comp-btn comp-btn--secondary">Secondary Link →</a>
+        </div>
+        <p class="resource-cta-note">This is an example footnote for platform availability or file details.</p>
+      </div>
+    </section>
+
+    <!---------- COMPONENT 16: FORMS (INLINE, BADGE, STACKED & MULTI-FIELD INQUIRY) ---------->
     <section id="forms" class="lib-section">
       <h2 class="lib-section-title">Forms</h2>
 
-      <!---------- NEWSLETTER SIGNUP FORM ---------->
+      <!---------- FORM VARIANT 1: INLINE NEWSLETTER SIGNUP ---------->
       <div class="comp-newsletter-card">
-        <h3>Newsletter Signup Form</h3>
-        <p>Inline email capture form for updates and subscriber lists.</p>
+        <h3>Inline Newsletter Form</h3>
+        <p>This is an example of a compact single-row email signup bar.</p>
         <form class="comp-form" action="#" method="post">
-          <input type="email" class="comp-input" placeholder="Enter your email address" aria-label="Email address" required />
+          <input type="email" class="comp-input" placeholder="email@example.com" aria-label="Email address" required />
           <button type="submit" class="comp-btn comp-btn--secondary">Subscribe</button>
         </form>
       </div>
 
-      <!---------- BRAND INQUIRY FORM (FROM PARTNERSHIP PAGE) ---------->
+      <!---------- FORM VARIANT 2: BADGE-TOPPED NEWSLETTER FORM ---------->
+      <div class="badge-newsletter-card">
+        <img src="images/wildflowers-square.png" alt="Example circular newsletter badge" class="badge-newsletter-icon" />
+        <h3>Badge-Topped Newsletter Form</h3>
+        <p>This is an example subtitle inviting visitors to sign up for updates.</p>
+        <form class="comp-form" action="#" method="post">
+          <input type="email" class="comp-input" placeholder="email@example.com" aria-label="Email address" required />
+          <button type="submit" class="comp-btn comp-btn--primary">Subscribe</button>
+        </form>
+        <p class="badge-newsletter-note">This is an example privacy note. Your email stays safe with us.</p>
+      </div>
+
+      <!---------- FORM VARIANT 3: STACKED NEWSLETTER WITH NAME & OPT-IN ---------->
+      <div class="newsletter-stacked-card">
+        <span class="comp-tag comp-tag--coral">Newsletter Variant</span>
+        <h3>Stacked Newsletter Form</h3>
+        <p>This is an example of a multi-field signup card with a name input and permission checkbox.</p>
+
+        <form class="newsletter-stacked-form" action="#" method="post">
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="sub-name">Full Name</label>
+              <input type="text" id="sub-name" name="sub-name" placeholder="Jane Doe" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sub-email">Email Address</label>
+              <input type="email" id="sub-email" name="sub-email" placeholder="email@example.com" required />
+            </div>
+          </div>
+
+          <label class="newsletter-check" for="sub-consent">
+            <input type="checkbox" id="sub-consent" name="sub-consent" required />
+            <span>This is an example opt-in checkbox for email updates.</span>
+          </label>
+
+          <div>
+            <button type="submit" class="comp-btn comp-btn--primary">Join List →</button>
+          </div>
+        </form>
+      </div>
+
+      <!---------- FORM VARIANT 4: MULTI-FIELD CONTACT / INQUIRY FORM ---------->
       <div id="inquiry-form" class="inquiry-card">
         <div class="inquiry-header">
-          <span class="comp-tag comp-tag--mint">Let's Collaborate</span>
-          <h2>Brand <em>Inquiry Form</em></h2>
+          <span class="comp-tag comp-tag--mint">Contact &amp; Inquiry</span>
+          <h2>Multi-Field <em>Inquiry Form</em></h2>
           <p>
-            Share a few details about your upcoming launch or campaign and I will follow up with my current media kit and rates within <strong>24–48 hours</strong>.
+            This is an example of a full project or partnership inquiry form with two-column inputs, a dropdown selector, and a message box.
           </p>
         </div>
 
         <form class="inquiry-form" action="#" method="post">
-          <!---------- ROW 1: BRAND NAME & CONTACT NAME ---------->
+          <!---------- ROW 1: NAME & COMPANY ---------->
           <div class="form-row-two">
             <div class="form-group">
-              <label for="brand-name">Brand or Agency Name</label>
-              <input type="text" id="brand-name" name="brand-name" placeholder="Company Name" required />
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="sender-name" placeholder="Jane Doe" required />
             </div>
 
             <div class="form-group">
-              <label for="contact-name">Your Name &amp; Role</label>
-              <input type="text" id="contact-name" name="contact-name" placeholder="e.g., Your Name, Partnerships Lead" required />
+              <label for="company-name">Company or Organization</label>
+              <input type="text" id="company-name" name="company-name" placeholder="Example Company LLC" required />
             </div>
           </div>
 
-          <!---------- ROW 2: WORK EMAIL & PARTNERSHIP TYPE ---------->
+          <!---------- ROW 2: EMAIL & SUBJECT / CATEGORY ---------->
           <div class="form-row-two">
             <div class="form-group">
-              <label for="contact-email">Work Email</label>
-              <input type="email" id="contact-email" name="contact-email" placeholder="name@example.com" required />
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="contact-email" placeholder="email@example.com" required />
             </div>
 
             <div class="form-group">
-              <label for="campaign-type">Partnership Type</label>
-              <select id="campaign-type" name="campaign-type" required>
-                <option value="" disabled selected>Select a campaign format...</option>
-                <option value="reels-tiktok">Sponsored TikTok / Instagram Reel</option>
-                <option value="youtube">YouTube Integration / Podcast Feature</option>
-                <option value="ugc">Bespoke UGC Content Package</option>
-                <option value="ambassador">Long-Term Brand Ambassadorship</option>
-                <option value="gifting">PR / Product Gifting</option>
+              <label for="inquiry-subject">Subject / Inquiry Type</label>
+              <select id="inquiry-subject" name="inquiry-subject" required>
+                <option value="" disabled selected>Select an option...</option>
+                <option value="option-1">This is an example of subject 1</option>
+                <option value="option-2">This is an example of subject 2</option>
+                <option value="option-3">This is an example of subject 3</option>
               </select>
             </div>
           </div>
 
-          <!---------- CAMPAIGN DETAILS TEXTAREA ---------->
+          <!---------- MESSAGE TEXTAREA ---------->
           <div class="form-group">
-            <label for="campaign-details">Campaign Goals, Deliverables &amp; Timeline</label>
-            <textarea id="campaign-details" name="campaign-details" rows="5" placeholder="Tell me about what I can help you achieve with this partnership..." required></textarea>
+            <label for="inquiry-message">Message</label>
+            <textarea id="inquiry-message" name="inquiry-message" rows="5" placeholder="This is an example message box. Write project details, questions, or timeline notes here..." required></textarea>
           </div>
 
-          <button type="submit" class="comp-btn comp-btn--primary inquiry-submit">Send Campaign Inquiry →</button>
+          <button type="submit" class="comp-btn comp-btn--primary inquiry-submit">Send Message →</button>
         </form>
       </div>
 
@@ -407,9 +723,9 @@
   <!---------- FOOTER ---------->
   <footer class="comp-footer">
     <div class="comp-footer-inner">
-      <p>&copy; 2026 Sierra Webster. All rights reserved.</p>
+      <p>&copy; 2026 Jane Doe / Brand Name. All rights reserved.</p>
       <div class="comp-footer-links">
-        <a href="../WebPortfolio/index.html">WebPortfolio Hub</a>
+        <a href="../WebPortfolio/index.html">Portfolio Hub</a>
       </div>
     </div>
   </footer>
