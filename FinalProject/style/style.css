@@ -670,54 +670,68 @@ body {
   }
 }
 
-/* Newsletter Band */
+/* Newsletter Band — Wider Centered Envelope Card */
 .newsletter-band {
   grid-column: 1 / -1;
   width: 100%;
   padding-top: 0;
   padding-bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.5rem;
 }
 
-.newsletter-inner {
+.newsletter-inner.newsletter-centered-envelope {
+  grid-column: 2 / span 10;
   background: var(--mint-translucent);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid rgba(199, 249, 210, 0.85);
-  border-radius: 24px;
-  padding: 1.85rem 2.25rem;
+  border-radius: 28px;
+  padding: 2.35rem 2.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.2rem;
   box-shadow: 0 12px 32px rgba(42, 25, 34, 0.06);
 }
 
-.newsletter-grid {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-}
-
-.newsletter-copy {
-  flex: 1 1 auto;
-  min-width: 0;
+.newsletter-centered-envelope .newsletter-copy {
   display: flex;
   flex-direction: column;
-  gap: 1.15rem;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: 66ch;
 }
 
-.newsletter-form {
+.newsletter-centered-envelope .newsletter-description {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--ink-dark);
+  opacity: 0.88;
+}
+
+.newsletter-centered-envelope .newsletter-form {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
+  justify-content: center;
+  gap: 0.85rem;
+  width: 100%;
+  max-width: 720px;
 }
 
 .newsletter-form input[type="email"] {
-  flex: 1 1 260px;
-  padding: 0.78rem 1.15rem;
+  flex: 1 1 300px;
+  padding: 0.82rem 1.25rem;
   border-radius: 999px;
   border: 1px solid rgba(42, 25, 34, 0.18);
-  background: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.92);
   font-family: 'Manrope', sans-serif;
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   color: var(--ink-dark);
   outline: none;
 }
@@ -754,7 +768,7 @@ body {
 }
 
 .band-art-newsletter {
-  max-height: 152px;
+  max-height: 148px;
 }
 
 .visually-hidden {
@@ -775,35 +789,38 @@ body {
     display: block;
     line-height: 1.15;
   }
+
+  .newsletter-inner.newsletter-centered-envelope {
+    grid-column: 1 / -1;
+    padding: 1.85rem 1.5rem;
+  }
 }
 
 @media (max-width: 700px) {
-  .shop-cta-inner,
-  .newsletter-grid {
+  .shop-cta-inner {
     flex-direction: column;
     align-items: flex-start;
+    padding: 1.5rem 1.6rem;
     gap: 1.25rem;
   }
 
-  .shop-cta-inner {
-    padding: 1.5rem 1.6rem;
-  }
-
-  .newsletter-inner {
-    padding: 1.6rem;
-  }
-
-  .newsletter-copy {
-    width: 100%;
-  }
-
-  .band-art-wrap {
+  .band-art-shop {
     align-self: flex-end;
+    max-height: 115px;
   }
 
-  .band-art-shop,
   .band-art-newsletter {
-    max-height: 115px;
+    max-height: 118px;
+  }
+
+  .newsletter-centered-envelope .newsletter-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .newsletter-form input[type="email"] {
+    flex: 0 0 auto;
+    width: 100%;
   }
 }
 

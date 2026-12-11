@@ -117,30 +117,33 @@
 
     <!---- NEWSLETTER FORM ---->
     <section id="newsletter" class="newsletter-band" aria-label="Newsletter Signup">
-      <div class="newsletter-inner">
-        <div class="newsletter-grid">
-          <div class="newsletter-copy">
-            <h2>Join the <em>Newsletter</em></h2>
-            <form class="newsletter-form" action="#" method="post">
-              <label for="newsletter-email" class="visually-hidden">Email address</label>
-              <input
-                id="newsletter-email"
-                type="email"
-                name="email"
-                placeholder="Enter your email address"
-                required
-              />
-              <button type="submit" class="btn btn-green-solid">Subscribe</button>
-            </form>
-          </div>
-          <div class="band-art-wrap">
-            <img
-              src="images/Newsletter.png"
-              alt="Frosted glass envelope with paper airplane"
-              class="band-art band-art-newsletter"
-            />
-          </div>
+      <div class="newsletter-inner newsletter-centered-envelope">
+        <div class="band-art-wrap newsletter-hero-art">
+          <img
+            src="images/newsletter.png"
+            alt="Frosted glass envelope with paper airplane"
+            class="band-art band-art-newsletter"
+          />
         </div>
+
+        <div class="newsletter-copy">
+          <h2>Join the <em>Newsletter</em></h2>
+          <p class="newsletter-description">
+            Sign up for our latest news, events, and product updates delivered directly to your inbox. You can unsubscribe at any time.
+          </p>
+        </div>
+
+        <form class="newsletter-form" action="#" method="post">
+          <label for="newsletter-email" class="visually-hidden">Email address</label>
+          <input
+            id="newsletter-email"
+            type="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit" class="btn btn-green-solid">Subscribe</button>
+        </form>
       </div>
     </section>
 
