@@ -1,50 +1,32 @@
-# The Bookshelf — Project 2 README
+# Final Project - .THE LAB
 
-## Client 2 Project Notes
+#### A multi-page creator website built for **Elena Brooks (Our Faux Creater) `.THE LAB`** featuring curated shop picks, short-form and podcast content embeds, a social media directory table, brand partnership details with a campaign inquiry form, a reusable component library, and a mobile hamburger navigation menu for mobile devices.
 
-* **Who They Are:** A literacy and reading organization
-* **Who They Want to Reach:** Young adults, particularly those who don't currently identify as readers
-* **What They Hope to Achieve:** Encourage more young adults to discover and enjoy reading books.
-* **What the Website Should Offer:** Engaging book discovery, accessible recommendations, and opportunities to explore reading based on personal interests.
-* **What to Keep in Mind:** Challenge assumptions about who reads, avoid intimidating newcomers, and make reading feel relevant, enjoyable, and approachable.
+## Pages & Structure
 
-### Additional Information (CHECK LIST)
+- `Index.html` — Hero typography, featured banner, YouTube Shorts / TikTok / Instagram highlight cards, shop callout, and newsletter signup
+- `about.html` — Personal story, mission statement, and interactive FAQ
+- `shop.html` — Product cards, "Shop More" feature area, and Amazon / LTK storefront links
+- `content.html` — Podcast feature, 3-column vertical reels grid, and social media links table
+- `partnership.html` — Partnership hero card, audience demographics bar, past campaign cards, and brand inquiry form
+- `component.html` — Component preview, color palette swatches, and typography/button examples
+- `style/style.css` — Shared visual tokens, blush and mint-green card styles, and tablet (`600px–1024px`) / mobile (`max-width: 600px`) media queries
 
-* [x] **Decision-maker and approvals:** Jordan
-#### [x] **Business basics (optional ideas; original concepts welcome):**
-#### [x] **Name variants | taglines | notes:** Keeping the original Name idea: The Bookshelf, A Book for Every Mood.
-* [x] **What we do:**
-#### [x] Help young adults discover books that match their interests and moods, in whatever format works for them, so reading feels like a choice and not an assignment. (Has been added)
-* [x] **Who we serve:**
-#### [x] Young adults who don't see themselves as readers, including people who haven't picked up a book since school.
-* [x] **What our site needs to accomplish (sell, book, inform, build credibility):**
-#### [x] Make book discovery feel low-pressure and fun
-#### [x] Build trust by showing a wide range of readers and genres
-#### [x] Provide recommendations by interest, mood, and time available
-#### [x] Allow users to join a mailing list, volunteer (book swaps, community events), and/or donate
-* [x] **Contact details, hours, locations, and social links:** (Has been updated and Added)
-#### [x] **Email:** `hello@thebookshelf.org` | `info@thebookshelf.org` | `volunteer@thebookshelf.org`
-#### [x] **Hours & Locations:** Online-first, with community events across America
-#### [x] **Social Links:** TikTok, BlueSky, Instagram (direct social icon links to the platform's search query results for BookTok or another relevant search term rather than a specific user profile).
-* [x] **Brand assets:**
-#### [x] **Logo ideas:** a folded page corner, bookmark, open book, or a puppy with a book held in its mouth
-#### [x] **Potential colors, fonts, and any existing style guidance:** bold, playful colors; a friendly serif for headings paired with a clean sans-serif for body text
-* [x] **Written content options:**
-#### [x] Recommendations by interest and mood, short reviews written by young readers, what counts as reading (graphic novels, audiobooks, short stories), easy ways to start, and how to find books through libraries and swaps.
-* [x] **Visual content:**
-#### [x] Diverse young readers in everyday settings (bus, bed, park), book imagery with cover usage cleared, and a sense of discovery and ease. Icons are in place of book images for book categories. Can be edited by the organization.
+## Project Reflection
 
----
+### What’s something new you learned while building your final site?
+#### While building the final site, I learned how to cleanly embed and size third-party vertical video players (YouTube Shorts, TikTok, and Instagram) inside CSS Grid containers so they stay proportional and aligned across desktop, tablet, and mobile viewports without causing horizontal overflow. I also learned how to cleanly organize an FAQ section that is easy and user-friendly.  
 
-## Reflection
+### How did you balance creativity and user experience while refining and polishing the final iteration?
+#### First, I did research and took notes on other social media influencers' websites. I noted what I wish I could see and how I wish I could have navigated those pages. From there, I designed my wireframe and website map. Using elements like tables and forms helped me decide where everything would go. Because this is for a social media influencer, I knew I needed to include sections for the latest posts and projects. I wanted a cleaner color palette than in past projects, so I chose lighter colors and searched more for feminine fonts. Staying on schedule and meeting my goals gave me plenty of wiggle room to explore design ideas and think through the overall look before building each page. 
 
-* **One HTML, CSS, or publishing skill I feel stronger in now:** 
-#### I feel good about building a strong html struckture as seen in my blankpage.html. I can use this to focus on early design before moving on to the rest of the website. It makes the process of building a cohesive website easier and easier to maintain. I also really enjoyed improoving my note's and labeling skilld because it makes it easier to change or trubleshoot a problem. 
-* **How it felt to navigate my own site & potential improvements:** 
-#### Moving between Home, About Us, Main Bookshelf, and Contact feels straightforward, and adding even more interactive filtering or direct category jumping could make browsing even smoother for readers. I also put in diffrent buttons to jump to diffrent pages, such as the 3 cards seen on the home page or the button to link the info and about pages.  
-* **Where I struggled and how I addressed it (or plan to next time):** 
-#### The thing i struggled with the most was getting the site to apear correctly on a mobile device. It took a lot of trouble shooting. Once I had it, it changed again so I had to redo it a second time. In the end, it turned out better and I kept a closer eye on the mobile device apearinces as i finished out my designs.
-* **If I had just one more week:** 
-#### I would refine spacing and responsive behavior through out the website. And maybe experiment more with the mobile device appearince. 
-* **What I'm most proud of & surprises:** 
-#### I'm proud of pulling together the mobile device appearince and also the cohesive design I chose with the glassy boxes, I feel like its simple but fun. I'm most surprised by the amount of labling and notes I added. Because in my own life, i dont do that as much. But if its for someelse it ended up clicking more for me. Now I know what I need to maintain going forward with future projects. 
+### What 2 things are you most proud of related to your final project?
+- **Cohesive design that flows well though out the entire page:** I am really proud of the time I spent looking for feminine fonts and thinking through the website's design and flow. In everyday life, I am not very feminine, especially when it comes to color palettes. I felt like I really struggled with it before. So, choosing this final project, I saw it as an opportunity to challenge myself, step outside my comfort level, and push my creative process. 
+- **Social media reel cards:** I am also proud of designing vertical video embeds that display a social media post or video. I got better at finding the right embed links, deciding where to place them, and making sure they flowed with the other content I created without throwing off the page's balance. Designing these first helped later when I created the content.html.  
+
+### What 2 skills did you learn over the semester that most influenced an aspect of your creative practice?
+- **Design and Project Planning & Wireframing:** Planning layouts with wireframes and website mapping. It was a big tool in my design process and time management. I was able to build out the overall layout and play more with design elements. Normally, I struggle with time management and thinking through a project from start to finish. However, I feel like I can use this tool in other areas of study. This tool helped me organize my thoughts, leave room for the creative process, and avoid feeling overwhelmed.
+- **Typography and Hierarchy:** I have studied typography and hierarchy in other classes before. However, in this class and semester, I felt like I could use it in a more practical way. I learned how to refine font choices and how they work together. With web design, I could better see these design choices and how they are used beyond a header or title. Going forward, I can apply this to other areas beyond web design.  
+
+### How do you see yourself applying 2 or more of the takeaways you've identified above into your future creative practice?
+#### Moving forward, I plan to use all of this to maintain a media design portfolio. The lessons I learned in time management and project planning are useful outside of web design. This will help me stay organized and complete projects and deliverables on time. I also plan to use the social media reel cards in my own personal web projects to better my outreach. I also plan to maintain a web-based portfolio as I further my studies. I can also better display my Photoshop, video, and Illustrator work. In review, this semester has greatly helped my creative process and helped me discover what works for me as a designer and artist. 
