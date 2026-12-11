@@ -3,18 +3,73 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>.THE LAB — Elena Brooks</title>
+  <title>Sierra Webster's Web Design Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css" />
+  <style>
+    .portfolio-cards-section {
+      max-width: 1200px;
+      margin: 2.5rem auto 4rem;
+      padding: 0 1.5rem;
+    }
+
+    .portfolio-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .portfolio-project-card {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .portfolio-project-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .portfolio-card-content {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .portfolio-card-content h2 {
+      margin: 0 0 0.65rem;
+      font-size: 1.25rem;
+    }
+
+    .portfolio-card-content p {
+      margin: 0 0 1.5rem;
+      flex-grow: 1;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 900px) {
+      .portfolio-cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
 
-  <!---- NAV BAR ---->
+  <!-- NAV BAR -->
   <header class="navbar" role="banner">
     <div class="navbar-inner">
-      <a href="Index.html" class="brand-mark"><span class="brand-dot">.</span>THE LAB</a>
+      <a href="index.html" class="brand-mark"><span class="brand-dot">.</span>SIERRA WEBSTER</a>
 
       <button
         type="button"
@@ -29,98 +84,60 @@
       </button>
 
       <nav id="primary-nav" class="nav-links" aria-label="Primary Navigation">
-        <a href="Index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="shop.html">Shop</a>
-        <a href="content.html">Content</a>
-        <a href="partnership.html">Work With Me</a>
+        <a href="index.html">Home</a>
+        <a href="#projects">Projects</a>
       </nav>
 
-      <a href="#newsletter" class="btn btn-pink-solid nav-cta">Follow Me</a>
+      <a href="#projects" class="btn btn-pink-solid nav-cta">View Work</a>
     </div>
   </header>
 
   <main class="home-wrapper">
 
-    <!---- HEADER ---->
-    <section class="hero-typography-only" aria-label="Introduction">
-      <h1 class="display-title">Social Media Moves Fast &amp; <em>So Should Your Social Media.</em></h1>
+    <!-- HEADER -->
+    <section class="hero-typography-only" aria-label="Portfolio Introduction">
+      <h1 class="display-title">Sierra Webster | <em>Web Design Portfolio</em></h1>
     </section>
 
-    <!---- IMAGE BANNER WITH FADE EFFECT ---->
+    <!-- IMAGE BANNER -->
     <section class="hero-fade-banner" aria-label="Featured Banner">
-      <img src="images/banner.jpg" alt="Elena Brooks portrait with dappled sunlight shadows" />
+      <img src="images/banner.jpg" alt="Featured portfolio banner image" />
     </section>
 
-    <!---- THREE STANDALONE GREEN SOCIAL BLOCKS (YOUTUBE SHORTS, TIKTOK, INSTAGRAM) ---->
-    <section id="social-feed" class="social-grid" aria-label="Social Media Highlights">
-      <article class="social-card">
-        <span class="tag tag-mint">YouTube Shorts</span>
-        <h2>Latest Short</h2>
-        <div class="embed-slot shorts-embed-slot">
-          <iframe
-            src="https://www.youtube.com/embed/clAPItNGkYk"
-            title="Keyframes in YouTube Create, clips &amp; Shorts &amp; more #shortsroundup"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-          ></iframe>
-        </div>
-      </article>
+    <!-- BODY: 3 HORIZONTAL PROJECT CARDS -->
+    <section id="projects" class="portfolio-cards-section" aria-label="Web Design Projects">
+      <div class="portfolio-cards-grid">
 
-      <article class="social-card">
-        <span class="tag tag-lavender">TikTok</span>
-        <h2>Trending Clip</h2>
-        <div class="embed-slot tiktok-embed-slot">
-          <iframe
-            src="https://www.tiktok.com/player/v1/7715535945210088717?music_info=1&amp;description=1"
-            title="TikTok video by @tiktokcreators"
-            allow="fullscreen; encrypted-media;"
-            allowfullscreen
-          ></iframe>
-        </div>
-      </article>
+        <!-- Card 1: Component Library -->
+        <article class="portfolio-project-card">
+          <img src="images/banner.jpg" alt="Component Library preview" />
+          <div class="portfolio-card-content">
+            <h2>Component Library</h2>
+            <p>A collection of reusable UI components, buttons, cards, and layout patterns built and tested across the semester.</p>
+            <a href="../ComponentLibrary/index.html" class="btn btn-pink-solid">Open Component Library</a>
+          </div>
+        </article>
 
-      <article class="social-card">
-        <span class="tag tag-coral">Instagram</span>
-        <h2>Recent Reel &amp; Post</h2>
-        <div class="embed-slot instagram-embed-slot">
-          <blockquote
-            class="instagram-media"
-            data-instgrm-permalink="https://www.instagram.com/p/Db_HEdzmyDi/"
-            data-instgrm-version="14"
-          >
-            <a href="https://www.instagram.com/p/Db_HEdzmyDi/" target="_blank" rel="noopener noreferrer">
-              View this post on Instagram
-            </a>
-          </blockquote>
-        </div>
-      </article>
-    </section>
+        <!-- Card 2: Project 2 -->
+        <article class="portfolio-project-card">
+          <img src="images/banner.jpg" alt="Project 2 preview" />
+          <div class="portfolio-card-content">
+            <h2>Project 2</h2>
+            <p>A responsive website project focused on structured page layouts, typography, and consistent visual hierarchy.</p>
+            <a href="../Project2/index.html" class="btn btn-pink-solid">Open Project 2</a>
+          </div>
+        </article>
 
-    <!---- SHOP LINK  ---->
-    <section class="shop-cta-band" aria-label="Shop Link">
-      <div class="shop-cta-inner">
-        <h2>Shop My <em>Favorites</em></h2>
-        <a href="shop.html" class="btn btn-pink-solid">Go to Shop →</a>
-      </div>
-    </section>
+        <!-- Card 3: Final Project -->
+        <article class="portfolio-project-card">
+          <img src="images/banner.jpg" alt="Final Project preview" />
+          <div class="portfolio-card-content">
+            <h2>Final Project</h2>
+            <p>My final multi-page web design project bringing together responsive layouts, media embeds, and custom components.</p>
+            <a href="../FinalProject/Index.html" class="btn btn-pink-solid">Open Final Project</a>
+          </div>
+        </article>
 
-    <!---- NEWSLETTER FORM ---->
-    <section id="newsletter" class="newsletter-band" aria-label="Newsletter Signup">
-      <div class="newsletter-inner">
-        <h2>Join the <em>Newsletter</em></h2>
-        <form class="newsletter-form" action="#" method="post">
-          <label for="newsletter-email" class="visually-hidden">Email address</label>
-          <input
-            id="newsletter-email"
-            type="email"
-            name="email"
-            placeholder="Enter your email address"
-            required
-          />
-          <button type="submit" class="btn btn-green-solid">Subscribe</button>
-        </form>
       </div>
     </section>
 
@@ -130,16 +147,13 @@
   <footer class="sandbox-footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-contact">
-        <span class="footer-name">Elena Brooks</span>
-        <a href="mailto:hello@elenabrooks.com" class="footer-email">hello@elenabrooks.com</a>
+        <span class="footer-name">Sierra Webster</span>
       </div>
 
-      <p class="footer-legal">&copy; 2026 Elena Brooks. All rights reserved.</p>
+      <p class="footer-legal">&copy; 2026 Sierra Webster. All rights reserved.</p>
 
       <div class="footer-socials" aria-label="Social Media Links">
-        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://github.com/sierra-webster" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
@@ -156,6 +170,5 @@
       });
     }
   </script>
-  <script async src="//www.instagram.com/embed.js"></script>
 </body>
 </html>
