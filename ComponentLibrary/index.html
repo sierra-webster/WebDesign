@@ -1,55 +1,249 @@
-<!-- HTML document structure goes here -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>MineSinger Studios</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Component Library — Sierra Webster</title>
+  <!---------- STYLESHEET LINK ---------->
+  <link rel="stylesheet" href="styles/library.css" />
 </head>
 <body>
-<!-- Add a nav section next for email, social media, and work links. -->  
-<div class="nav-bar">
-  <nav>
-    <ul>
-      <li><a href="index.html"><img src="images/home.svg" alt="Home" class="nav-icon"></a></li>
-      <li><a href="about.html">My Work</a></li>
-      <li><a href="info.html">Social Media & Info</a></li>
-    </ul>
-  </nav> 
-</div>
-<!-- Header element and stylesheet -->
-<header>
-   
-    <h1 style="text-align: center;">MineSinger Studios</h1>
-    <h2 style="text-align: center;">By Sierra Webster</h2>
-</header>
 
-<!-- Main page content is found here, requires editing in paragraphs -->
-<div class="about-container">
-    <img src="images/profile.jpg" 
-         alt="Image for my webpage"
-         style="width: 450px;">
-    <p> Here is my introduction section, about who I am and what I do. I havent gotten around to finishing it <strong>yet</strong>, but I plan to update it soon! What I do is create beautiful art. </p>
-</div> 
-
-    <!-- Bottom Footer Bar with email and social media links -->
-    <div class="footer-bar">
-        <a href="mailto:sierra.minesinger@gmail.com" 
-           class="footer-item">
-           Let's Talk: sierra.minesinger@gmail.com
-        </a>
-        <a href="https://www.instagram.com/sierraminesinger/" 
-           class="footer-item" target="_blank">
-           Instagram: @sierraminesinger
-        </a>
-        <a href="https://tiktok.com/@sierra.minesinger" 
-           class="footer-item" target="_blank">
-           TikTok: @sierra.minesinger
-        </a>
+  <!---------- TOP NAVIGATION BAR ---------->
+  <header class="comp-navbar">
+    <div class="comp-navbar-inner">
+      <a href="index.html" class="comp-brand">COMPONENT LIBRARY</a>
+      <nav class="comp-nav-links" aria-label="Component Library Navigation">
+        <a href="#tags">Tags</a>
+        <a href="#buttons">Buttons</a>
+        <a href="#cards">Cards</a>
+        <a href="#social-cards">Social Feed</a>
+        <a href="#social-table">Social Table</a>
+        <a href="#forms">Forms</a>
+      </nav>
     </div>
+  </header>
+
+  <!---------- MAIN LIBRARY CONTENT ---------->
+  <main class="lib-main">
+
+    <!---------- HERO / PAGE HEADER ---------->
+    <section class="lib-hero">
+      <span class="comp-tag comp-tag--lavender">UI Components</span>
+      <h1>Reusable Web Components</h1>
+      <p>A clean set of interface components built for reuse across coursework, Final Project pages, and portfolio hubs.</p>
+    </section>
+
+    <!---------- COMPONENT 1: TAGS & BADGES ---------->
+    <section id="tags" class="lib-section">
+      <h2 class="lib-section-title">Tags &amp; Badges</h2>
+      <div class="lib-preview-box">
+        <div class="comp-tag-group">
+          <span class="comp-tag comp-tag--mint">Mint Badge</span>
+          <span class="comp-tag comp-tag--lavender">Lavender Badge</span>
+          <span class="comp-tag comp-tag--coral">Coral Badge</span>
+        </div>
+      </div>
+    </section>
+
+    <!---------- COMPONENT 2: BUTTONS ---------->
+    <section id="buttons" class="lib-section">
+      <h2 class="lib-section-title">Buttons</h2>
+      <div class="lib-preview-box">
+        <div class="comp-btn-group">
+          <a href="#" class="comp-btn comp-btn--primary">Primary Button</a>
+          <a href="#" class="comp-btn comp-btn--secondary">Secondary Button</a>
+          <a href="#" class="comp-btn comp-btn--outline">Outline Button</a>
+        </div>
+      </div>
+    </section>
+
+    <!---------- COMPONENT 3: 3-COLUMN CARD GRID ---------->
+    <section id="cards" class="lib-section">
+      <h2 class="lib-section-title">Project Cards (3-Column Grid)</h2>
+      <div class="comp-card-grid">
+
+        <!---------- CARD 1 ---------->
+        <article class="comp-card">
+          <div class="comp-card-media"></div>
+          <div class="comp-card-body">
+            <span class="comp-tag comp-tag--mint">Component</span>
+            <h3>Card One</h3>
+            <p>Reusable card layout with optional preview area, badge, short summary, and action button.</p>
+            <a href="#" class="comp-btn comp-btn--outline">Learn More</a>
+          </div>
+        </article>
+
+        <!---------- CARD 2 ---------->
+        <article class="comp-card">
+          <div class="comp-card-media"></div>
+          <div class="comp-card-body">
+            <span class="comp-tag comp-tag--lavender">Component</span>
+            <h3>Card Two</h3>
+            <p>Designed to sit side-by-side on desktop screens and stack cleanly on mobile devices.</p>
+            <a href="#" class="comp-btn comp-btn--outline">Learn More</a>
+          </div>
+        </article>
+
+        <!---------- CARD 3 ---------->
+        <article class="comp-card">
+          <div class="comp-card-media"></div>
+          <div class="comp-card-body">
+            <span class="comp-tag comp-tag--coral">Component</span>
+            <h3>Card Three</h3>
+            <p>Copy any .comp-card block into another page and update its title, text, and link.</p>
+            <a href="#" class="comp-btn comp-btn--outline">Learn More</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 4: SOCIAL MEDIA FEED CARDS ---------->
+    <section id="social-cards" class="lib-section">
+      <h2 class="lib-section-title">Social Media Feed Cards</h2>
+      <div class="comp-social-grid">
+
+        <!---------- YOUTUBE SHORTS CARD ---------->
+        <article class="comp-social-card">
+          <span class="comp-tag comp-tag--mint">YouTube Shorts</span>
+          <h3>Latest Short</h3>
+          <div class="comp-embed-placeholder">
+            <p>9:16 Short Video Embed Slot</p>
+            <a href="#" class="comp-btn comp-btn--outline">Watch on YouTube</a>
+          </div>
+        </article>
+
+        <!---------- TIKTOK CARD ---------->
+        <article class="comp-social-card">
+          <span class="comp-tag comp-tag--lavender">TikTok</span>
+          <h3>Trending Clip</h3>
+          <div class="comp-embed-placeholder">
+            <p>TikTok Creator Embed Slot</p>
+            <a href="#" class="comp-btn comp-btn--outline">View on TikTok</a>
+          </div>
+        </article>
+
+        <!---------- INSTAGRAM CARD ---------->
+        <article class="comp-social-card">
+          <span class="comp-tag comp-tag--coral">Instagram</span>
+          <h3>Recent Reel &amp; Post</h3>
+          <div class="comp-embed-placeholder">
+            <p>Instagram Post / Reel Embed Slot</p>
+            <a href="#" class="comp-btn comp-btn--outline">View on Instagram</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!---------- COMPONENT 5: SOCIAL MEDIA PLATFORM TABLE ---------->
+    <section id="social-table" class="lib-section">
+      <h2 class="lib-section-title">Social Media Table</h2>
+      <div class="comp-table-wrap">
+        <table class="comp-table">
+          <!---------- TABLE HEADER ---------->
+          <thead>
+            <tr>
+              <th scope="col">Platform</th>
+              <th scope="col">Handle</th>
+              <th scope="col">Content Focus</th>
+              <th scope="col">Posting Schedule</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <!---------- TABLE BODY ---------->
+          <tbody>
+            <tr>
+              <td><strong>YouTube Shorts</strong></td>
+              <td>@thelabcreator</td>
+              <td>Quick editing tutorials &amp; behind-the-scenes</td>
+              <td>2x Weekly</td>
+              <td><span class="comp-tag comp-tag--mint">Active</span></td>
+            </tr>
+            <tr>
+              <td><strong>TikTok</strong></td>
+              <td>@thelabstudio</td>
+              <td>Short-form trends, day-in-the-life &amp; creative process</td>
+              <td>4x Weekly</td>
+              <td><span class="comp-tag comp-tag--lavender">Featured</span></td>
+            </tr>
+            <tr>
+              <td><strong>Instagram</strong></td>
+              <td>@thelab.social</td>
+              <td>Visual carousels, Reels &amp; brand partnerships</td>
+              <td>3x Weekly</td>
+              <td><span class="comp-tag comp-tag--coral">Open for Collabs</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!---------- COMPONENT 6: FORMS (NEWSLETTER & PARTNERSHIP) ---------->
+    <section id="forms" class="lib-section">
+      <h2 class="lib-section-title">Forms</h2>
+      <div class="comp-forms-grid">
+
+        <!---------- NEWSLETTER SIGNUP FORM ---------->
+        <div class="comp-form-card">
+          <h3>Newsletter Signup Form</h3>
+          <p>Inline email capture form adapted from the Final Project homepage.</p>
+          <form class="comp-form" action="#" method="post">
+            <input type="email" class="comp-input" placeholder="Enter your email address" aria-label="Email address" required />
+            <button type="submit" class="comp-btn comp-btn--secondary">Subscribe</button>
+          </form>
+        </div>
+
+        <!---------- PARTNERSHIP / WORK WITH ME FORM ---------->
+        <div class="comp-form-card">
+          <h3>Brand Partnership Inquiry Form</h3>
+          <p>Structured contact form for sponsorships, campaign inquiries, and media kit requests.</p>
+          <form class="comp-contact-form" action="#" method="post">
+            <div class="comp-field">
+              <label for="partner-name">Name or Brand</label>
+              <input id="partner-name" type="text" name="name" placeholder="Your name or company" required />
+            </div>
+
+            <div class="comp-field">
+              <label for="partner-email">Work Email</label>
+              <input id="partner-email" type="email" name="email" placeholder="you@brand.com" required />
+            </div>
+
+            <div class="comp-field">
+              <label for="partner-type">Collaboration Type</label>
+              <select id="partner-type" name="collaboration">
+                <option value="sponsored-video">Sponsored Short / Reel</option>
+                <option value="ugc">UGC Content Package</option>
+                <option value="ambassador">Long-Term Brand Ambassador</option>
+              </select>
+            </div>
+
+            <div class="comp-field">
+              <label for="partner-message">Project Details</label>
+              <textarea id="partner-message" name="message" placeholder="Share campaign timeline and deliverables..."></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="comp-btn comp-btn--primary">Send Inquiry</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!---------- FOOTER ---------->
+  <footer class="comp-footer">
+    <div class="comp-footer-inner">
+      <p>&copy; 2026 Sierra Webster. All rights reserved.</p>
+      <div class="comp-footer-links">
+        <a href="../WebPortfolio/index.html">WebPortfolio Hub</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>

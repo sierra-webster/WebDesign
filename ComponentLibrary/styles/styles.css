@@ -1,380 +1,478 @@
-  @font-face {
-    font-family: 'fastelar';
-    src: url('fonts/fastelar.ttf') format('truetype');
-} 
-@font-face {
-    font-family: 'winterlady';
-    src: url('fonts/winterlady.ttf') format('truetype');
-}
-@font-face {
-    font-family: 'boldbodytext';
-    src: url('fonts/boldbodytext.ttf') format('truetype');
+/* ==========================================================================
+   TABLE OF CONTENTS
+   --------------------------------------------------------------------------
+   1. CSS Custom Properties (Design Tokens)
+   2. Reset & Base Typography
+   3. Navigation Bar (.comp-navbar)
+   4. Showcase Page Layout (.lib-*)
+   5. Tags & Badges (.comp-tag)
+   6. Buttons (.comp-btn)
+   7. Card Grid (.comp-card-grid, .comp-card)
+   8. Social Media Highlights (.comp-social-grid, .comp-social-card)
+   9. Social Media & Analytics Table (.comp-table-wrap, .comp-table)
+   10. Forms — Newsletter & Partnership (.comp-form, .comp-contact-form)
+   11. Footer (.comp-footer)
+   12. Responsive Breakpoints
+   ========================================================================== */
+
+
+/* ---------- 1. CSS CUSTOM PROPERTIES (DESIGN TOKENS) ---------- */
+:root {
+  /* Surface & Text Colors */
+  --bg-page: #faf7f8;
+  --bg-surface: #ffffff;
+  --bg-soft: #f5eff2;
+  --text-main: #1f191c;
+  --text-muted: #5c5257;
+  --border-subtle: #e7dde1;
+
+  /* Brand & Accent Colors */
+  --accent-primary: #c93b7b;
+  --accent-primary-hover: #a82b63;
+  --accent-secondary: #246a4f;
+  --accent-secondary-hover: #1b523d;
+
+  /* Tag / Badge Color Pairs */
+  --tag-mint-bg: #dff5ec;
+  --tag-mint-text: #155e43;
+  --tag-lavender-bg: #ece4fa;
+  --tag-lavender-text: #47287d;
+  --tag-coral-bg: #fde3dc;
+  --tag-coral-text: #8a2c17;
+
+  /* Radii, Shadows & Font Stack */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 8px 24px rgba(31, 25, 28, 0.05);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-.card-v2 {
-    background-color: #B46a72;
-    border: 1px solid #a8b58a;
-    border-radius: 12px;
-    max-width: 350px;
-    margin: 20px auto;
-    padding: 20px;
-    color: #ffffff;
-    text-align: center;
-}
-.card-v2 .card-image {
-    width: 100%;
-    border-radius: 8px;
-    object-fit: cover;
-}
-.card-v2 .card-button {
-    display: inline-block;
-    margin-top: 10px;
-    padding: 8px 16px;
-    background-color: #87dd05f3;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 6px;
-}
 
-body {
-    background-color: #fff7e6;
-    color: #0fe077;
-}
- h1 {
-	color: #b46a72;
-    font-size: 90px;
-    font-family: 'fastelar', sans-serif;
-}
-h2 {
-    color: #19283c;
-    font-size: 36px;
-    font-family: 'winterlady', cursive;
-}
-h3 {
-    color: #19283c;
-    font-size: 22px;
-    font-family: 'Italiana', serif;
-}
-
-p {
-    color: #19283c;
-    font-family: 'Manrope', sans-serif;
-}
-a {
-    color: #19283c;
-}
-.about-container {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 40px;
-    max-width: 1000px;
-    margin: 40px auto;
-}
-
-.about-container p{
-    max-width: 350px;
-    text-align: left;
-    font-size: 26px; 
-    line-height: 1.6;
-}
-.footer-bar {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  max-width: 1000px;
-  margin: 100px auto 50px auto;
-  padding: 0 20px;
-
-}
-.footer-bar a {
-  color: #7c8e5e;
-  text-decoration: none;
-  font-family: 'fastelar', sans-serif;
-  font-size: 1.25rem;
-  letter-spacing: 1px;
-  transition: color 0.2s ease;
-}
-.footer-bar a:hover {
-  color: #f7c8d3;
-}
-.nav-bar {
-    width: 100%;
-    background-color: #19283c;
-    border-bottom: 3px solid #f7c8d3;
-    position: sticky;
-    top: 0 ;
-    z-index: 1000;
-}
-nav ul {
-    list-style-type: none;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 50px;
-    padding: 15px 50px;
-    margin: 0;
-}
-nav a {
-    color: #f7c8d3;
-    text-decoration: none;
-    font-family: 'boldbodytext', sans-serif;
-    font-size: 24px;
-    letter-spacing: 1px;
-}
-nav a:hover {
-    color: #fff7e6;
-}
-.nav-icon {
-    width: 28px;
-    height: 28px;
-    vertical-align: middle;
-    object-fit: contain;
-    transform: transform o.2s ease;
-}
-.nav-icon:hover {
-    transform: scale(1.2);
-}
-.social-links {
-    margin-top: 70px;
-    text-align: center;
-}
-
-.social-link,
-.social-links p {
-  font-size: 22px;
-  margin: 20px auto;
-  text-align: center;
-  display: block;
-  width: 100%;
-}
-
-.social-links a {
-    font-size: 22px;
-}
-.social-logo {
-    width: 30px;
-    height: 30px;
-    margin: 8px;
-}
-
-#gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px;
-  max-width: 1000px;
-  margin: 40px auto;
-}
-
-#gallery .card {
-  width: 30%; 
-  border: 1px solid #b46a72;
-  border-radius: 8px;
-  padding: 15px;
-  text-align: center;
-  background-color: #b46a72;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+/* ---------- 2. RESET & BASE TYPOGRAPHY ---------- */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-}
-
-#gallery .card img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 5px;
-}
-
-#gallery .card h3 {
-  font-size: 1.25rem;
-  margin: 10px 0 5px 0;
-}
-
-#gallery .card p {
-  font-size: 0.9rem;
-  color: #fff7e6;
-}
-
-.footer-bar p {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-}
-.about-container {
-    border: 2px solid #b46a72;
-    padding: 20px;
-    border-radius: 8px;
-}
-.work-container {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 18px;
-}
-.Hero {
-    border: 2px solid #b46a72;
-    border-radius: 12px;
-    padding: 24px;
-    max-width: 400px;
-    margin: 20px auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-.hero-img {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-bottom: 12px;
-}
-
-body {
-  font-family: "Manrope", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.form-container {
-  display: flex;
-  flex-direction: row;
-  max-width: 900px;
-  margin: 40px auto;
-  border-radius: 16px;
-  box-shadow: 0 10px 30px rgba(35, 64, 110, 0.3);
-  background-color: #19283c;
-}
-
-.form-v2 {
-  flex: 1;                 
-  padding: 30px;
-  background-color: #7c8e5e; 
-  border: none;             
-  width: 100%;
-}
-
-.form-image {
-  flex: 1;                 
-  display: flex;
-}
-
-.form-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;        
-  display: block;
-}
-
-@media (max-width: 768px) {
-    .form-container {
-        flex-direction: column;
-        width: 90%;
-    }
-
-    .form-image {
-        height: 250px;          
-    }
-}
-.form-v2 fieldset {
-  border: none;
+  margin: 0;
   padding: 0;
 }
 
-.form-v2 legend {
-  font-size: 1.2rem;
-  font-weight: bold;
-  margin-bottom: 15px;
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
 }
 
-.form-v2 label {
-  display: block;
-  margin-top: 15px;
-  font-weight: bold;
+
+/* ---------- 3. NAVIGATION BAR (.comp-navbar) ---------- */
+.comp-navbar {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.form-v2 input[type="text"],
-.form-v2 input[type="email"],
-.form-v2 select {
-  width: 100%;
-  padding: 8px;
-  margin-top: 5px;
-  font-size: 1rem;
-  border: 1px solid #aaa;
-  border-radius: 5px;
-  box-sizing: border-box;
+.comp-navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
 }
 
-.form-v2 button {
-  margin-top: 20px;
-  background-color: #a8b58a;
-  color: #f2ebdd;
-  padding: 10px 20px;
-  font-size: 1rem;
-  border: none;
-  border-radius: 6px;
+.comp-brand {
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--text-main);
+  letter-spacing: 0.04em;
+}
+
+.comp-nav-links {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.comp-nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.comp-nav-links a:hover {
+  color: var(--accent-primary);
+}
+
+
+/* ---------- 4. SHOWCASE PAGE LAYOUT (.lib-*) ---------- */
+.lib-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.lib-hero {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.lib-hero h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  margin-top: 0.5rem;
+}
+
+.lib-hero p {
+  color: var(--text-muted);
+  max-width: 640px;
+  margin-top: 0.5rem;
+}
+
+.lib-section {
+  margin-bottom: 3.25rem;
+}
+
+.lib-section-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.lib-preview-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-soft);
+}
+
+
+/* ---------- 5. TAGS & BADGES (.comp-tag) ---------- */
+.comp-tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.comp-tag {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* Mint tag variant */
+.comp-tag--mint {
+  background-color: var(--tag-mint-bg);
+  color: var(--tag-mint-text);
+}
+
+/* Lavender tag variant */
+.comp-tag--lavender {
+  background-color: var(--tag-lavender-bg);
+  color: var(--tag-lavender-text);
+}
+
+/* Coral tag variant */
+.comp-tag--coral {
+  background-color: var(--tag-coral-bg);
+  color: var(--tag-coral-text);
+}
+
+
+/* ---------- 6. BUTTONS (.comp-btn) ---------- */
+.comp-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.comp-btn {
+  display: inline-block;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 0.7rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
   cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.form-v2 button:hover {
-  background-color: #;
+/* Primary filled button */
+.comp-btn--primary {
+  background-color: var(--accent-primary);
+  color: #ffffff;
 }
 
-.map-container {
-  display: none;
-  max-width: 500px;
-  margin: 15px auto;
+.comp-btn--primary:hover {
+  background-color: var(--accent-primary-hover);
 }
 
-#map-toggle:checked + .map-container {
-  display: block;
+/* Secondary filled button */
+.comp-btn--secondary {
+  background-color: var(--accent-secondary);
+  color: #ffffff;
 }
 
-.table-container {
-  max-width: 700px;
-  margin: 30px auto;
-  padding: 0 15px;
+.comp-btn--secondary:hover {
+  background-color: var(--accent-secondary-hover);
+}
+
+/* Outlined button */
+.comp-btn--outline {
+  background-color: transparent;
+  color: var(--text-main);
+  border-color: var(--border-subtle);
+}
+
+.comp-btn--outline:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+
+/* ---------- 7. CARD GRID (.comp-card-grid, .comp-card) ---------- */
+.comp-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.comp-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.comp-card-media {
+  height: 150px;
+  background: linear-gradient(135deg, #f7d6e0, #e6dcf8);
+}
+
+.comp-card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.comp-card-body h3 {
+  font-size: 1.15rem;
+  margin: 0.5rem 0;
+}
+
+.comp-card-body p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+
+/* ---------- 8. SOCIAL MEDIA HIGHLIGHTS (.comp-social-grid) ---------- */
+.comp-social-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.comp-social-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.comp-social-card h3 {
+  font-size: 1.1rem;
+}
+
+.comp-embed-placeholder {
+  background-color: var(--bg-soft);
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-md);
+  min-height: 220px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  gap: 0.75rem;
 }
 
-.table-container table {
+
+/* ---------- 9. SOCIAL MEDIA & ANALYTICS TABLE (.comp-table) ---------- */
+.comp-table-wrap {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  overflow-x: auto;
+}
+
+.comp-table {
   width: 100%;
   border-collapse: collapse;
-  background-color: #4d2639;
-  color: #f2ebdd;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
-}
-
-.table-container th, 
-.table-container td {
-  padding: 12px 15px;
   text-align: left;
-  border-bottom: 1px solid #78806a;
-  vertical-align: middle;
+  font-size: 0.94rem;
 }
 
-.table-container th {
-  background-color: #381a29;
-  font-weight: bold;
+.comp-table thead {
+  background-color: var(--bg-soft);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.table-container a {
-  color: #f2ebdd;
-  text-decoration: underline;
+.comp-table th,
+.comp-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.table-container a:hover {
-  opacity: 0.8;
+.comp-table th {
+  font-weight: 700;
+  color: var(--text-main);
 }
 
-.map-button-container {
-  text-align: center;
-  margin: 25px auto;
+.comp-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.comp-table tbody tr:hover {
+  background-color: #fcf9fa;
+}
+
+
+/* ---------- 10. FORMS — NEWSLETTER & PARTNERSHIP (.comp-form) ---------- */
+.comp-forms-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.comp-form-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.comp-form-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+
+.comp-form-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.15rem;
+}
+
+/* Inline Newsletter Form */
+.comp-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.comp-input {
+  flex: 1 1 210px;
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+/* Stacked Partnership / Inquiry Form */
+.comp-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.comp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.comp-field label {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.comp-field input,
+.comp-field select,
+.comp-field textarea {
   width: 100%;
-  display: block;
+  padding: 0.7rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  font-family: inherit;
+  font-size: 0.94rem;
+  background-color: var(--bg-surface);
 }
 
-.map-button-container label {
-  cursor: pointer;
-  display: inline-block;
+.comp-field textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+
+/* ---------- 11. FOOTER (.comp-footer) ---------- */
+.comp-footer {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 1.75rem 1.5rem;
+}
+
+.comp-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.comp-footer-links a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 1rem;
+}
+
+
+/* ---------- 12. RESPONSIVE BREAKPOINTS ---------- */
+@media (max-width: 900px) {
+  .comp-card-grid,
+  .comp-social-grid,
+  .comp-forms-grid {
+    grid-template-columns: 1fr;
+  }
 }
