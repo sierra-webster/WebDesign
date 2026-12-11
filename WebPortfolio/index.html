@@ -27,18 +27,19 @@
       margin: 0.65rem auto 0;
     }
 
-    /* ---------- BELOW-HEADER INTRO & PHOTO SPOTLIGHT (2/3 TEXT, 1/3 PHOTO) ---------- */
+    /* ---------- 2/3 WIDTH WHITE SPOTLIGHT CARD ---------- */
     .portfolio-spotlight {
+      width: calc((100% - 3rem) * 2 / 3 + 1.5rem);
       display: grid;
-      grid-template-columns: 2fr 1fr;
-      gap: 1.75rem;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 1.5rem;
       align-items: center;
       background: rgba(255, 255, 255, 0.78);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border: 1px solid rgba(255, 255, 255, 0.85);
       border-radius: 18px;
-      padding: 1.75rem;
+      padding: 1.5rem;
       margin-bottom: 2.25rem;
       box-shadow: 0 10px 28px rgba(31, 25, 28, 0.06);
     }
@@ -47,30 +48,30 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 0.75rem;
+      gap: 0.65rem;
     }
 
     .portfolio-spotlight-copy h2 {
-      font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+      font-size: clamp(1.25rem, 2.1vw, 1.65rem);
       line-height: 1.25;
       margin: 0;
     }
 
     .portfolio-spotlight-copy p {
       margin: 0;
-      max-width: 620px;
+      font-size: 0.95rem;
     }
 
     .portfolio-spotlight-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 0.75rem;
-      margin-top: 0.35rem;
+      margin-top: 0.25rem;
     }
 
     .portfolio-spotlight-media {
       width: 100%;
-      height: 310px;
+      height: 270px;
       border-radius: 14px;
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.9);
@@ -119,13 +120,17 @@
     }
 
     @media (max-width: 900px) {
-      .portfolio-spotlight,
+      .portfolio-spotlight {
+        width: 100%;
+        grid-template-columns: 1fr;
+      }
+
       .portfolio-cards-row {
         grid-template-columns: 1fr;
       }
 
       .portfolio-spotlight-media {
-        height: 360px;
+        height: 340px;
       }
     }
   </style>
@@ -168,7 +173,7 @@
       <p>A collection of web design projects, reusable UI components, and responsive layouts built this semester.</p>
     </header>
 
-    <!---------- BELOW-HEADER INTRO & PHOTO SPOTLIGHT ---------->
+    <!---------- BELOW-HEADER INTRO & PHOTO SPOTLIGHT (2/3 WIDTH CARD) ---------->
     <section id="spotlight" class="portfolio-spotlight" aria-label="Portfolio Introduction and Featured Photo">
       <div class="portfolio-spotlight-copy">
         <span class="tag tag-mint">Creator &amp; Designer</span>
