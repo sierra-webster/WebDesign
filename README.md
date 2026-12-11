@@ -1,5 +1,7 @@
 # Final Project - .THE LAB
 
+**Live Site:** [https://sierra-webster.github.io/WebDesign/FinalProject/Index.html](https://sierra-webster.github.io/WebDesign/FinalProject/Index.html)
+
 #### A multi-page creator website built for **Elena Brooks (Our Faux Creater) `.THE LAB`** featuring curated shop picks, short-form and podcast content embeds, a social media directory table, brand partnership details with a campaign inquiry form, a reusable component library, and a mobile hamburger navigation menu for mobile devices.
 
 ## Pages & Structure
