@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>.THE LAB — Elena Brooks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+
+  <!---- NAV BAR ---->
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <a href="Index.html" class="brand-mark"><span class="brand-dot">.</span>THE LAB</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary Navigation">
+        <a href="Index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="content.html">Content</a>
+        <a href="partnership.html">Work With Me</a>
+      </nav>
+
+      <a href="#newsletter" class="btn btn-pink-solid nav-cta">Follow Me</a>
+    </div>
+  </header>
+
+  <main class="home-wrapper">
+
+    <!---- HEADER ---->
+    <section class="hero-typography-only" aria-label="Introduction">
+      <h1 class="display-title">Social Media Moves Fast &amp; <em>So Should Your Social Media.</em></h1>
+    </section>
+
+    <!---- IMAGE BANNER WITH FADE EFFECT ---->
+    <section class="hero-fade-banner" aria-label="Featured Banner">
+      <img src="images/banner.jpg" alt="Elena Brooks portrait with dappled sunlight shadows" />
+    </section>
+
+    <!---- THREE STANDALONE GREEN SOCIAL BLOCKS (YOUTUBE SHORTS, TIKTOK, INSTAGRAM) ---->
+    <section id="social-feed" class="social-grid" aria-label="Social Media Highlights">
+      <article class="social-card">
+        <span class="tag tag-mint">YouTube Shorts</span>
+        <h2>Latest Short</h2>
+        <div class="embed-slot shorts-embed-slot">
+          <iframe
+            src="https://www.youtube.com/embed/clAPItNGkYk"
+            title="Keyframes in YouTube Create, clips &amp; Shorts &amp; more #shortsroundup"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </article>
+
+      <article class="social-card">
+        <span class="tag tag-lavender">TikTok</span>
+        <h2>Trending Clip</h2>
+        <div class="embed-slot tiktok-embed-slot">
+          <iframe
+            src="https://www.tiktok.com/player/v1/7715535945210088717?music_info=1&amp;description=1"
+            title="TikTok video by @tiktokcreators"
+            allow="fullscreen; encrypted-media;"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </article>
+
+      <article class="social-card">
+        <span class="tag tag-coral">Instagram</span>
+        <h2>Recent Reel &amp; Post</h2>
+        <div class="embed-slot instagram-embed-slot">
+          <blockquote
+            class="instagram-media"
+            data-instgrm-permalink="https://www.instagram.com/p/Db_HEdzmyDi/"
+            data-instgrm-version="14"
+          >
+            <a href="https://www.instagram.com/p/Db_HEdzmyDi/" target="_blank" rel="noopener noreferrer">
+              View this post on Instagram
+            </a>
+          </blockquote>
+        </div>
+      </article>
+    </section>
+
+    <!---- SHOP LINK  ---->
+    <section class="shop-cta-band" aria-label="Shop Link">
+      <div class="shop-cta-inner">
+        <h2>Shop My <em>Favorites</em></h2>
+        <a href="shop.html" class="btn btn-pink-solid">Go to Shop →</a>
+      </div>
+    </section>
+
+    <!---- NEWSLETTER FORM ---->
+    <section id="newsletter" class="newsletter-band" aria-label="Newsletter Signup">
+      <div class="newsletter-inner">
+        <h2>Join the <em>Newsletter</em></h2>
+        <form class="newsletter-form" action="#" method="post">
+          <label for="newsletter-email" class="visually-hidden">Email address</label>
+          <input
+            id="newsletter-email"
+            type="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit" class="btn btn-green-solid">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="sandbox-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <span class="footer-name">Elena Brooks</span>
+        <a href="mailto:hello@elenabrooks.com" class="footer-email">hello@elenabrooks.com</a>
+      </div>
+
+      <p class="footer-legal">&copy; 2026 Elena Brooks. All rights reserved.</p>
+
+      <div class="footer-socials" aria-label="Social Media Links">
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const primaryNav = document.getElementById('primary-nav');
+
+    if (menuToggle && primaryNav) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = primaryNav.classList.toggle('is-open');
+        menuToggle.classList.toggle('is-open', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+  </script>
+  <script async src="//www.instagram.com/embed.js"></script>
+</body>
+</html>
