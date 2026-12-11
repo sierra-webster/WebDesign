@@ -1,3 +1,22 @@
+/* ==========================================================================
+   TABLE OF CONTENTS
+
+   1. Fonts & CSS Custom Properties (:root)
+   2. Reset & Base Body Styles
+   3. Fixed Navigation Bar & Hover Effects (.navbar, .nav-links)
+   4. Shared Pill Buttons (.btn)
+   5. Component Sandbox Layout & Cards (.sandbox-wrapper, .preview-card)
+   6. Color Palette Swatches (.palette-strip, .swatch)
+   7. Footer (.sandbox-footer)
+   8. Home Page — Index.html (.home-wrapper, .hero-fade-banner, .social-grid, .newsletter-band)
+   9. About Page — about.html (.about-story-card, .about-split-grid, .faq-item)
+   10. Shop Page — shop.html (.product-grid, .shop-more-inner, .storefront-grid)
+   11. Content Page — content.html (.podcast-card, .reels-grid, .social-table-card)
+   12. Partnership Page — partnership.html (.partner-hero-card, .demographics-bar, .past-projects-grid, .inquiry-card)
+   13. Animations & Reduced Motion (@keyframes gentleFadeUp)
+   14. Mobile & Tablet Responsive Breakpoints (.menu-toggle, @media)
+   ========================================================================== */
+
 /* --- FONT --- */
 @font-face {
   font-family: 'FrauncesLocal';
@@ -1873,6 +1892,40 @@ body {
 
   .tilted-photo {
     max-width: 340px;
+  }
+}
+
+/* --- SUBTLE ENTRANCE ANIMATION --- */
+@keyframes gentleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-typography-only .display-title,
+.about-story-card,
+.shop-hero,
+.content-header,
+.partner-hero-card {
+  animation: gentleFadeUp 0.55s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
