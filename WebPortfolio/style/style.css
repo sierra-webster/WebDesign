@@ -1,15 +1,15 @@
 /* ==========================================================================
    TABLE OF CONTENTS
    --------------------------------------------------------------------------
-   1. CSS Custom Properties (Design Tokens)
-   2. Reset & Base Typography
-   3. Top Navigation Bar (.navbar)
-   4. Portfolio Hub Container & Header (.portfolio-hub-main, .portfolio-hub-header)
-   5. Tags & Buttons (.tag, .btn, .inline-link)
-   6. Centered 2/3 Spotlight Card (.portfolio-spotlight)
-   7. 3-Column Semester Project Grid (.portfolio-cards-row, .preview-card)
-   8. Footer (.sandbox-footer)
-   9. Responsive Breakpoints
+1. CSS Custom Properties (Design Tokens)
+2. Reset & Base Typography
+3. Top Navigation Bar (.navbar)
+4. Portfolio Hub Container & Header (.portfolio-hub-main, .portfolio-hub-header)
+5. Tags & Buttons (.tag, .btn, .inline-link)
+6. Centered 2/3 Spotlight Card (.portfolio-spotlight)
+7. 3-Column Semester Project Grid (.portfolio-cards-row, .preview-card)
+8. Footer (.sandbox-footer)
+9. Responsive Breakpoints
    ========================================================================== */
 
 
@@ -44,7 +44,7 @@
 }
 
 
-/* ---------- BASE TYPOGRAPHY ---------- */
+/* ---------- 2. RESET & BASE TYPOGRAPHY ---------- */
 *,
 *::before,
 *::after {
@@ -73,7 +73,7 @@ body {
 }
 
 
-/* ---------- NAVIGATION BAR ---------- */
+/* ---------- 3. TOP NAVIGATION BAR (.navbar) ---------- */
 .navbar {
   position: sticky;
   top: 0;
@@ -113,15 +113,36 @@ body {
 }
 
 .nav-links a {
+  position: relative;
   text-decoration: none;
   color: var(--text-main);
   font-weight: 600;
   font-size: 0.92rem;
+  padding-bottom: 0.2rem;
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent-pink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
   color: var(--accent-pink);
+}
+
+.nav-links a:hover::after,
+.nav-links a:focus-visible::after {
+  transform: scaleX(1);
 }
 
 .menu-toggle {
@@ -147,7 +168,7 @@ body {
 }
 
 
-/* ---------- HEADER ---------- */
+/* ---------- 4. PORTFOLIO HUB CONTAINER & HEADER ---------- */
 .portfolio-hub-main {
   flex: 1;
   width: 100%;
@@ -184,7 +205,7 @@ body {
 }
 
 
-/* ---------- TAGS AND BUTTONS ---------- */
+/* ---------- 5. TAGS & BUTTONS (.tag, .btn, .inline-link) ---------- */
 .tag {
   display: inline-block;
   align-self: flex-start;
@@ -233,18 +254,42 @@ body {
 }
 
 .inline-link {
+  position: relative;
+  display: inline-block;
+  align-self: flex-start;
   color: var(--accent-pink);
   font-weight: 700;
   font-size: 0.9rem;
   text-decoration: none;
+  padding-bottom: 0.15rem;
+  transition: color 0.2s ease;
 }
 
-.inline-link:hover {
-  text-decoration: underline;
+.inline-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent-pink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.inline-link:hover,
+.inline-link:focus-visible {
+  color: var(--accent-pink-hover);
+}
+
+.inline-link:hover::after,
+.inline-link:focus-visible::after {
+  transform: scaleX(1);
 }
 
 
-/* ---------- SPOTLIGHT CARD ---------- */
+/* ---------- 6. CENTERED 2/3 SPOTLIGHT CARD (.portfolio-spotlight) ---------- */
 .portfolio-spotlight {
   width: calc((100% - 3rem) * 2 / 3 + 1.5rem);
   margin: 0 auto 2.35rem;
@@ -305,7 +350,7 @@ body {
 }
 
 
-/* ---------- PROJECT GRID CARDS ---------- */
+/* ---------- 7. 3-COLUMN SEMESTER PROJECT GRID (.portfolio-cards-row) ---------- */
 .portfolio-cards-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -353,6 +398,7 @@ body {
   font-size: 0.92rem;
   flex-grow: 1;
 }
+
 
 /* ---------- 8. FOOTER (.sandbox-footer) ---------- */
 .sandbox-footer {
@@ -435,16 +481,38 @@ body {
 }
 
 .footer-socials a {
+  position: relative;
   color: var(--text-main);
   font-weight: 700;
   text-decoration: none;
+  padding-bottom: 0.2rem;
   transition: color 0.2s ease, transform 0.15s ease;
 }
 
-.footer-socials a:hover {
+.footer-socials a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent-pink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
   color: var(--accent-pink);
   transform: translateY(-1px);
 }
+
+.footer-socials a:hover::after,
+.footer-socials a:focus-visible::after {
+  transform: scaleX(1);
+}
+
 
 /* ---------- 9. RESPONSIVE BREAKPOINTS ---------- */
 @media (max-width: 900px) {
@@ -495,49 +563,5 @@ body {
 
   .footer-socials {
     justify-content: center;
-  }
-}
-
-/* ---------- 9. RESPONSIVE BREAKPOINTS ---------- */
-@media (max-width: 900px) {
-  .portfolio-spotlight {
-    width: 100%;
-    grid-template-columns: 1fr;
-  }
-
-  .portfolio-spotlight-media {
-    height: 340px;
-  }
-
-  .portfolio-cards-row {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 680px) {
-  .menu-toggle {
-    display: flex;
-  }
-
-  .nav-cta {
-    display: none;
-  }
-
-  .nav-links {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    padding-top: 0.75rem;
-    border-top: 1px solid var(--border-subtle);
-  }
-
-  .nav-links.is-open {
-    display: flex;
-  }
-
-  .footer-inner {
-    flex-direction: column;
-    text-align: center;
   }
 }
