@@ -4,27 +4,87 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sierra Webster's Web Design Portfolio</title>
+  <!---------- GOOGLE FONTS & STYLESHEETS ---------->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style/style.css" />
   <style>
+    /* ---------- PORTFOLIO HUB LAYOUT ---------- */
     .portfolio-hub-main {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 3rem 1.5rem 4rem;
+      padding: 2.5rem 1.5rem 2.75rem;
     }
 
     .portfolio-hub-header {
       text-align: center;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2rem;
     }
 
     .portfolio-hub-header p {
-      max-width: 640px;
-      margin: 0.75rem auto 0;
+      max-width: 660px;
+      margin: 0.65rem auto 0;
     }
 
+    /* ---------- BELOW-HEADER INTRO & PHOTO SPOTLIGHT ---------- */
+    .portfolio-spotlight {
+      display: grid;
+      grid-template-columns: 1.2fr 0.85fr;
+      gap: 1.75rem;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      border-radius: 18px;
+      padding: 1.75rem;
+      margin-bottom: 2.25rem;
+      box-shadow: 0 10px 28px rgba(31, 25, 28, 0.06);
+    }
+
+    .portfolio-spotlight-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.7rem;
+    }
+
+    .portfolio-spotlight-copy h2 {
+      font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    .portfolio-spotlight-copy p {
+      margin: 0;
+    }
+
+    .portfolio-spotlight-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.35rem;
+    }
+
+    .portfolio-spotlight-media {
+      width: 100%;
+      height: 320px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 8px 20px rgba(31, 25, 28, 0.08);
+    }
+
+    .portfolio-spotlight-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    /* ---------- 3-COLUMN PROJECT CARDS ---------- */
     .portfolio-cards-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -51,16 +111,27 @@
       flex-grow: 1;
     }
 
+    /* ---------- BALANCED FOOTER SPACING ---------- */
+    .sandbox-footer {
+      padding-top: 1.25rem;
+      padding-bottom: 1.25rem;
+    }
+
     @media (max-width: 900px) {
+      .portfolio-spotlight,
       .portfolio-cards-row {
         grid-template-columns: 1fr;
+      }
+
+      .portfolio-spotlight-media {
+        height: 360px;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- NAV BAR -->
+  <!---------- TOP NAVIGATION BAR ---------->
   <header class="navbar" role="banner">
     <div class="navbar-inner">
       <a href="index.html" class="brand-mark"><span class="brand-dot">.</span>SIERRA WEBSTER</a>
@@ -79,6 +150,7 @@
 
       <nav id="primary-nav" class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
+        <a href="#spotlight">About</a>
         <a href="#projects">Projects</a>
       </nav>
 
@@ -86,40 +158,63 @@
     </div>
   </header>
 
+  <!---------- MAIN PORTFOLIO HUB ---------->
   <main class="portfolio-hub-main">
 
-    <!-- HEADER -->
+    <!---------- PORTFOLIO HERO HEADER ---------->
     <header class="portfolio-hub-header">
       <h1 class="display-title">Sierra Webster | <em>Web Design Portfolio</em></h1>
       <p>A collection of web design projects, reusable UI components, and responsive layouts built this semester.</p>
     </header>
 
-    <!-- BODY: 3 HORIZONTAL CARDS FROM YOUR COMPONENT LIBRARY -->
+    <!---------- BELOW-HEADER INTRO & PHOTO SPOTLIGHT ---------->
+    <section id="spotlight" class="portfolio-spotlight" aria-label="Portfolio Introduction and Featured Photo">
+      <div class="portfolio-spotlight-copy">
+        <span class="tag tag-mint">Creator &amp; Designer</span>
+        <h2>Blending Traditional Craft, Storytelling &amp; Modern Web Design</h2>
+        <p>
+          Explore my coursework and creative web builds—from a modular UI component library to multi-page layouts and responsive media showcases.
+        </p>
+        <div class="portfolio-spotlight-actions">
+          <a href="#projects" class="btn btn-pink-solid">Browse Projects</a>
+          <a href="../ComponentLibrary/index.html" class="inline-link">Explore Component Library &rarr;</a>
+        </div>
+      </div>
+
+      <div class="portfolio-spotlight-media">
+        <img src="Screenshots/socialmedia.jpg" alt="Sierra Webster wearing traditional regalia and beadwork" />
+      </div>
+    </section>
+
+    <!---------- SEMESTER WEB PROJECT CARDS ---------->
     <section id="projects" aria-label="Semester Web Projects">
       <div class="portfolio-cards-row">
 
+        <!---------- CARD 1: COMPONENT LIBRARY ---------->
         <article class="preview-card">
-          <img src="images/banner.jpg" alt="Component Library preview" class="portfolio-card-thumb" />
+          <img src="Screenshots/background.jpeg" alt="Component Library preview thumbnail" class="portfolio-card-thumb" />
           <span class="tag tag-mint">Components</span>
           <h3>Component Library</h3>
           <p class="portfolio-card-desc">A reusable UI library featuring buttons, badges, cards, navigation patterns, and layout components.</p>
-          <a href="../ComponentLibrary/index.html" class="inline-link">Open Component Library →</a>
+          <a href="../ComponentLibrary/index.html" class="inline-link">Open Component Library &rarr;</a>
         </article>
 
+        <!---------- CARD 2: PROJECT 2 ---------->
         <article class="preview-card">
-          <img src="images/banner.jpg" alt="Project 2 preview" class="portfolio-card-thumb" />
+          <img src="Screenshots/Project2.png" alt="Project 2 preview thumbnail" class="portfolio-card-thumb" />
           <span class="tag tag-lavender">Project 2</span>
           <h3>Project 2</h3>
           <p class="portfolio-card-desc">A responsive multi-page website built around structured grids, typography, and clear visual hierarchy.</p>
-          <a href="../Project2/index.html" class="inline-link">Open Project 2 →</a>
+          <a href="../Project2/index.html" class="inline-link">Open Project 2 &rarr;</a>
         </article>
 
+        <!---------- CARD 3: FINAL PROJECT ---------->
         <article class="preview-card">
-          <img src="images/banner.jpg" alt="Final Project preview" class="portfolio-card-thumb" />
+          <img src="Screenshots/FinalProject.jpg" alt="Final Project preview thumbnail" class="portfolio-card-thumb" />
           <span class="tag tag-coral">Final Project</span>
           <h3>Final Project</h3>
           <p class="portfolio-card-desc">My complete final website combining responsive page templates, media embeds, and custom UI components.</p>
-          <a href="../FinalProject/Index.html" class="inline-link">Open Final Project →</a>
+          <a href="../FinalProject/Index.html" class="inline-link">Open Final Project &rarr;</a>
         </article>
 
       </div>
@@ -127,7 +222,7 @@
 
   </main>
 
-  <!-- FOOTER -->
+  <!---------- FOOTER ---------->
   <footer class="sandbox-footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-contact">
@@ -142,6 +237,7 @@
     </div>
   </footer>
 
+  <!---------- MOBILE NAVIGATION TOGGLE ---------->
   <script>
     const menuToggle = document.querySelector('.menu-toggle');
     const primaryNav = document.getElementById('primary-nav');
