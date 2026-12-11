@@ -1912,7 +1912,7 @@ body {
 .shop-hero,
 .content-header,
 .partner-hero-card {
-  animation: gentleFadeUp 0.55s ease-out both;
+  animation: gentleFadeUp 0.7s ease-out both;
 }
 
 @media (prefers-reduced-motion: reduce) {
